@@ -36,6 +36,7 @@ nothing is sent to the game's server. Uninstalling the app erases everything.
 | **Workouts** | Exercise, date, volume (reps, duration, weight) and proof of the workout: mode (declared, guided, verified by the camera or the pedometer), step count, average heart rate if it comes from Health Connect or Health. The server uses it to check that the workout is realistic and to compute rankings. |
 | **Hero profile** | Hero name, level, friend code, and the adventurer card you choose to show (scene, motto, at most three feats). |
 | **Friends, groups, chat** | Your friend requests, blocks, group workouts, and the messages you send (500 characters at most). |
+| **Reports** | If you report a message or a player: the reason, your optional details, the reported hero's name and, for a message, a copy of that message and the 10 before it in the chat. Only the game team reads them; the reported player doesn't know who reported them. |
 | **Presence** | The last time you opened the game, visible to your friends and your group ("online"). |
 | **Notifications** | Your phone's notification identifier, your language, and whether you accept social notifications, to tell you about an invitation, a friend request or a message. |
 | **Camera readings** (only if you turn on the camera tuning mode) | The angles of your joints during a set, **without any image**, to improve rep counting. |
@@ -66,7 +67,8 @@ Limited Use requirements.
 - **Performance of the service** you ask for: account, save, friends, groups, chat, rankings, notifications.
 - **Consent**: camera, microphone, health data, notifications. You can withdraw it at any time in your phone's
   settings.
-- **Legitimate interest**: game security (workout checks, message rate limit, blocking players).
+- **Legitimate interest**: game security (workout checks, message rate limit, blocking players) and moderation
+  (handling reports).
 
 ## 6. Who else processes your data
 
@@ -86,8 +88,11 @@ Some of these providers are based in the United States; transfers are covered by
 
 - Your account data is kept **as long as your account exists**.
 - Group chats are erased **24 hours after the group workout ends**.
+- Reports are kept **for one year at most**, for moderation.
 - When you delete your account, **everything is erased immediately**: save, workouts, profile, friends, blocks, groups
-  you created, messages, presence, notification identifiers and camera readings.
+  you created, messages, presence, notification identifiers, camera readings and reports made against you. Only the
+  reports you sent remain until they are erased, no longer linked to your account (the copy of the chat may still show
+  your hero name).
 - Data kept on your phone is erased when you uninstall the app.
 
 ## 8. Your rights

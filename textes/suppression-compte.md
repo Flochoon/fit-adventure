@@ -31,15 +31,18 @@ Tout ce qui est en ligne, **définitivement** :
 - ta sauvegarde en ligne, tes séances, tes records et ton profil de héros (nom, niveau, code ami, carte d'aventurier) ;
 - tes amis, tes blocages, les groupes que tu as créés, tes messages et tes discussions avec tes amis ;
 - ta place dans les classements et le raid ;
-- ta présence (« en ligne »), tes identifiants de notification et tes relevés de la caméra.
+- ta présence (« en ligne »), tes identifiants de notification et tes relevés de la caméra ;
+- les signalements faits contre toi.
 
-Rien n'est conservé après la suppression, et le compte ne peut pas être récupéré.
+Rien d'autre n'est conservé après la suppression, et le compte ne peut pas être récupéré.
 
 ## Ce qui reste
 
 - **La partie enregistrée sur ton téléphone**, si tu as choisi de la garder (ou si tu passes par e-mail) : elle
   disparaît quand tu désinstalles l'app.
 - **Ta voix de coach et ton cri de victoire** n'ont jamais quitté ton téléphone : ils disparaissent aussi avec l'app.
+- **Les signalements que tu as envoyés** restent pour la modération, sans lien avec ton compte (la copie de la
+  discussion peut encore montrer ton nom de héros), et sont effacés au bout d'un an au plus.
 - Les e-mails échangés pour ta demande de suppression sont gardés le temps de la traiter.
 
 ## Effacer seulement une partie de tes données

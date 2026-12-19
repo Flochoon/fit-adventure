@@ -36,6 +36,7 @@ téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app effac
 | **Séances** | Exercice, date, volume (répétitions, durée, charge) et preuve de la séance : mode (déclarée, guidée, vérifiée par la caméra ou le podomètre), nombre de pas, fréquence cardiaque moyenne si elle vient de Health Connect ou Santé. Le serveur s'en sert pour vérifier que la séance est réaliste et calculer les classements. |
 | **Profil de héros** | Nom de héros, niveau, code ami, et la carte d'aventurier que tu choisis de montrer (décor, devise, trois exploits au plus). |
 | **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). |
+| **Signalements** | Si tu signales un message ou un joueur : le motif, ton détail facultatif, le nom du héros signalé et, pour un message, une copie de ce message et des 10 précédents de la discussion. Seule l'équipe du jeu les lit ; le joueur signalé ne sait pas qui l'a signalé. |
 | **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »). |
 | **Notifications** | L'identifiant de notification de ton téléphone, ta langue, et si tu acceptes les notifications sociales, pour te prévenir d'une invitation, d'une demande d'ami ou d'un message. |
 | **Relevés de la caméra** (seulement si tu actives le mode réglage de la caméra) | Les angles de tes articulations pendant une série, **sans aucune image**, pour améliorer le comptage des répétitions. |
@@ -68,7 +69,8 @@ compris leurs exigences d'utilisation limitée.
 - **Exécution du service** que tu demandes : compte, sauvegarde, amis, groupes, discussion, classements, notifications.
 - **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les
   réglages du téléphone.
-- **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs).
+- **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs)
+  et modération (traitement des signalements).
 
 ## 6. Qui d'autre traite tes données
 
@@ -88,8 +90,11 @@ contractuelles (clauses contractuelles types de la Commission européenne ou cad
 
 - Tes données de compte sont gardées **tant que ton compte existe**.
 - Les discussions de groupe sont effacées **24 heures après la fin de la séance de groupe**.
+- Les signalements sont gardés **un an au plus**, le temps de la modération.
 - Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, blocages,
-  groupes créés, messages, présence, identifiants de notification et relevés de la caméra.
+  groupes créés, messages, présence, identifiants de notification, relevés de la caméra et signalements faits contre
+  toi. Seuls les signalements que tu as envoyés restent jusqu'à leur effacement, sans lien avec ton compte (la copie
+  de la discussion peut encore montrer ton nom de héros).
 - Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app.
 
 ## 8. Tes droits
