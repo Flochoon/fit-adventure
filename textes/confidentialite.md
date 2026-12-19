@@ -1,0 +1,121 @@
+# Politique de confidentialité de FitAdventure
+
+*Dernière mise à jour : 19 décembre 2026*
+
+FitAdventure est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
+données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
+ton téléphone, il n'y a ni publicité, ni outil de mesure d'audience, ni revente de données.**
+
+## 1. Qui est responsable de tes données
+
+FitAdventure est développé par Florentin Lochon, développeur indépendant, en France.
+Pour toute question ou demande sur tes données : **fit.adventure.app@gmail.com**
+
+## 2. Jouer sans compte
+
+Le compte est facultatif. Sans compte, ta partie (héros, séances, progression, réglages) reste **uniquement sur ton
+téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app efface tout.
+
+## 3. Ce que le jeu utilise, et pourquoi
+
+### Sur ton téléphone seulement
+
+| Donnée | À quoi elle sert | Ce qui en sort |
+|---|---|---|
+| **Caméra** | Compter tes répétitions (squats, pompes…). L'image est analysée en direct sur le téléphone. | **Aucune image ni vidéo** n'est enregistrée ou envoyée. |
+| **Micro** | Enregistrer, si tu le veux, ta propre voix de coach et ton cri de victoire. | Les enregistrements restent sur le téléphone. |
+| **Podomètre** | Compter tes pas pendant une marche ou une course pour la certifier. Sur Android, un suivi continue écran éteint pendant la séance, avec une notification visible, et s'arrête avec elle. | Seul le nombre de pas de la séance peut partir avec la séance (voir plus bas). Aucune position GPS n'est utilisée. |
+| **Health Connect** (Android) / **Santé** (iPhone) | Lire, avec ton accord, tes entraînements, ta distance, ta fréquence cardiaque et tes pas, pour certifier tes séances de cardio et faire progresser ton héros. | Le jeu n'écrit rien dans ces apps. Voir plus bas ce qui part avec une séance. |
+
+### Sur le serveur du jeu, si tu crées un compte
+
+| Donnée | À quoi elle sert |
+|---|---|
+| **Adresse e-mail** (ou ton compte Google si tu te connectes avec Google) | Te connecter sans mot de passe et retrouver ta partie sur un autre appareil. |
+| **Sauvegarde de la partie** | Synchroniser ton héros entre tes appareils : apparence, muscles, objets, succès, réglages, historique des séances. |
+| **Séances** | Exercice, date, volume (répétitions, durée, charge) et preuve de la séance : mode (déclarée, guidée, vérifiée par la caméra ou le podomètre), nombre de pas, fréquence cardiaque moyenne si elle vient de Health Connect ou Santé. Le serveur s'en sert pour vérifier que la séance est réaliste et calculer les classements. |
+| **Profil de héros** | Nom de héros, niveau, code ami, et la carte d'aventurier que tu choisis de montrer (décor, devise, trois exploits au plus). |
+| **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). |
+| **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »). |
+| **Notifications** | L'identifiant de notification de ton téléphone, ta langue, et si tu acceptes les notifications sociales, pour te prévenir d'une invitation, d'une demande d'ami ou d'un message. |
+| **Relevés de la caméra** (seulement si tu actives le mode réglage de la caméra) | Les angles de tes articulations pendant une série, **sans aucune image**, pour améliorer le comptage des répétitions. |
+
+### Ce que les autres joueurs voient
+
+Les autres joueurs connectés voient seulement : ton **nom de héros**, ton **niveau**, ton **code ami**, l'apparence et
+l'équipement de ton héros, tes succès et ta carte d'aventurier, ainsi que ta place dans les classements et le raid.
+Tes amis voient aussi quand tu étais en ligne, et les messages que tu leur envoies. **Ton adresse e-mail n'est jamais
+montrée aux autres joueurs.**
+
+Le « contrat d'honneur » (section Fun des Paramètres) est facultatif : si tu l'actives et que tu manques ton objectif de
+la semaine, le message que tu as choisi à l'avance est envoyé à l'ami que tu as désigné.
+
+## 4. Données de santé
+
+Tes séances, tes pas et ta fréquence cardiaque sont des **données de santé**. Le jeu ne les lit qu'avec ton accord
+explicite, donné dans la fenêtre d'autorisation d'Android ou d'iOS, et seulement pour faire fonctionner le jeu
+(certifier tes séances, faire progresser ton héros, classements). Elles ne servent **jamais** à de la publicité, ne sont
+ni vendues ni transmises à des assureurs, des employeurs ou des courtiers en données.
+
+Tu peux retirer cet accord à tout moment dans les réglages de Health Connect ou de Santé : le jeu continue de
+fonctionner, tes séances sont alors simplement « guidées » au lieu d'être « vérifiées ».
+
+L'utilisation des données reçues de Health Connect respecte les règles d'utilisation des données de Health Connect, y
+compris leurs exigences d'utilisation limitée.
+
+## 5. Bases légales (RGPD)
+
+- **Exécution du service** que tu demandes : compte, sauvegarde, amis, groupes, discussion, classements, notifications.
+- **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les
+  réglages du téléphone.
+- **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs).
+
+## 6. Qui d'autre traite tes données
+
+Le jeu ne partage tes données qu'avec les prestataires techniques nécessaires à son fonctionnement :
+
+| Prestataire | Rôle |
+|---|---|
+| **Supabase** | Hébergement du serveur et de la base de données (Union européenne, en Irlande), envoi des e-mails de connexion. |
+| **Google** (Firebase Cloud Messaging) | Acheminer les notifications vers ton téléphone ; l'aperçu d'une notification (par exemple le nom d'un ami et le début de son message) transite par ce service. |
+| **Google** (connexion avec Google) | Te connecter avec ton compte Google, si tu choisis cette option. |
+| **Expo** (EAS Update) | Télécharger les mises à jour du jeu ; reçoit des informations techniques (version de l'app, type d'appareil, adresse IP). |
+
+Certains de ces prestataires sont établis aux États-Unis ; les transferts sont encadrés par leurs garanties
+contractuelles (clauses contractuelles types de la Commission européenne ou cadre de protection des données UE–États-Unis).
+
+## 7. Durée de conservation
+
+- Tes données de compte sont gardées **tant que ton compte existe**.
+- Les discussions de groupe sont effacées **24 heures après la fin de la séance de groupe**.
+- Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, blocages,
+  groupes créés, messages, présence, identifiants de notification et relevés de la caméra.
+- Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app.
+
+## 8. Tes droits
+
+Tu peux à tout moment accéder à tes données, les corriger, les effacer, en recevoir une copie, t'opposer à leur
+utilisation ou en limiter l'usage, et retirer ton consentement. Écris à **fit.adventure.app@gmail.com** depuis
+l'adresse liée à ton compte ; tu reçois une réponse sous un mois au plus.
+
+**Supprimer ton compte** : dans l'app, *Paramètres → ton compte → Supprimer mon compte*. Sans l'app :
+[page de suppression du compte](./suppression-compte.md).
+
+Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la **CNIL**
+(www.cnil.fr).
+
+## 9. Âge minimum
+
+FitAdventure s'adresse aux personnes de **13 ans et plus**. Entre 13 et 15 ans, la création d'un compte demande
+l'accord d'un parent. Si tu penses qu'un enfant plus jeune a créé un compte, écris-nous : il sera supprimé.
+
+## 10. Sécurité
+
+Les échanges avec le serveur sont chiffrés (HTTPS). Chaque joueur ne peut lire et modifier que ses propres données ;
+les classements, les amis et la discussion passent par des fonctions du serveur qui ne montrent que le nécessaire.
+Aucun mot de passe n'est stocké : la connexion se fait par lien envoyé par e-mail ou par Google.
+
+## 11. Changements
+
+La nouvelle version est publiée sur cette page. Pour un changement important, tu es prévenu dans l'app ou par e-mail avant qu'il s'applique. La date en haut
+de la page indique la dernière mise à jour.
