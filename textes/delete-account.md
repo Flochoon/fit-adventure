@@ -27,11 +27,12 @@ If you no longer have the app or your phone:
 
 Everything online, **for good**:
 
-- your email address and your account;
-- your online save, workouts, records and hero profile (name, level, friend code, adventurer card);
+- your email address and your account, with the Google name and photo kept in it if you signed in with Google;
+- your online save (including daily steps), workouts, records and hero profile (name, level, friend code, adventurer card);
 - your friends, blocks, the groups you created, your messages and your chats with your friends;
 - your place in the rankings and the raid;
 - your presence ("online"), your notification identifiers and your camera readings;
+- the bugs and ideas you sent us from the game;
 - the reports made against you.
 
 Nothing else is kept after deletion, and the account cannot be recovered.
@@ -39,7 +40,8 @@ Nothing else is kept after deletion, and the account cannot be recovered.
 ## What remains
 
 - **The game saved on your phone**, if you chose to keep it (or if you go through email): it disappears when you
-  uninstall the app.
+  uninstall the app. If your phone's Google backup is on, a copy may remain in your own Google account: you can erase
+  it in your phone's settings.
 - **Your coach voice and victory shout** never left your phone: they also disappear with the app.
 - **The reports you sent** remain for moderation, no longer linked to your account (the copy of the chat may still
   show your hero name), and are erased after one year at most.

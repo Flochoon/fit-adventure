@@ -1,6 +1,6 @@
 # Politique de confidentialité de FitAdventure
 
-*Dernière mise à jour : 19 décembre 2026*
+*Dernière mise à jour : 23 décembre 2026*
 
 FitAdventure est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
 données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
@@ -14,7 +14,11 @@ Pour toute question ou demande sur tes données : **fit.adventure.app@gmail.com*
 ## 2. Jouer sans compte
 
 Le compte est facultatif. Sans compte, ta partie (héros, séances, progression, réglages) reste **uniquement sur ton
-téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app efface tout.
+téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app l'efface de ton téléphone.
+
+**Sauvegarde Google de ton téléphone (Android)** : si tu l'as activée, Android peut garder une copie des données de l'app
+dans ton propre compte Google, avec ou sans compte FitAdventure. Cette copie ne passe pas par le serveur du jeu et nous
+n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Google de ton téléphone.
 
 ## 3. Ce que le jeu utilise, et pourquoi
 
@@ -24,19 +28,21 @@ téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app effac
 |---|---|---|
 | **Caméra** | Compter tes répétitions (squats, pompes…). L'image est analysée en direct sur le téléphone. | **Aucune image ni vidéo** n'est enregistrée ou envoyée. |
 | **Micro** | Enregistrer, si tu le veux, ta propre voix de coach et ton cri de victoire. | Les enregistrements restent sur le téléphone. |
-| **Podomètre** | Compter tes pas pendant une marche ou une course pour la certifier. Sur Android, un suivi continue écran éteint pendant la séance, avec une notification visible, et s'arrête avec elle. | Seul le nombre de pas de la séance peut partir avec la séance (voir plus bas). Aucune position GPS n'est utilisée. |
-| **Health Connect** (Android) / **Santé** (iPhone) | Lire, avec ton accord, tes entraînements, ta distance, ta fréquence cardiaque et tes pas, pour certifier tes séances de cardio et faire progresser ton héros. | Le jeu n'écrit rien dans ces apps. Voir plus bas ce qui part avec une séance. |
+| **Podomètre** | Compter tes pas pendant une marche ou une course pour la certifier et, si tu allumes le « Compteur de pas », ceux de la journée. Sur Android, un suivi continue écran éteint pendant la séance, avec une notification visible, et s'arrête avec elle ; le « Compteur de pas » reste allumé, avec sa propre notification, jusqu'à ce que tu l'arrêtes. | Sans compte, rien. Avec un compte, le nombre de pas de la séance et les pas de la journée (voir plus bas). Aucune position GPS n'est utilisée. |
+| **Health Connect** (Android) / **Santé** (iPhone) | Lire, avec ton accord, tes entraînements, ta distance, ta fréquence cardiaque et tes pas, pour certifier tes séances de cardio et faire progresser ton héros. | Le jeu n'écrit rien dans ces apps. Voir plus bas ce qui part avec une séance et avec la sauvegarde. |
 
 ### Sur le serveur du jeu, si tu crées un compte
 
 | Donnée | À quoi elle sert |
 |---|---|
 | **Adresse e-mail** (ou ton compte Google si tu te connectes avec Google) | Te connecter sans mot de passe et retrouver ta partie sur un autre appareil. |
-| **Sauvegarde de la partie** | Synchroniser ton héros entre tes appareils : apparence, muscles, objets, succès, réglages, historique des séances. |
+| **Nom et photo de ton compte Google** (seulement si tu te connectes avec Google ou lies ton compte Google) | Google transmet ton nom et le lien vers ta photo de profil au moment de la connexion ; ils sont gardés avec ton compte. Le jeu ne s'en sert pas et ne les montre **jamais** aux autres joueurs. |
+| **Sauvegarde de la partie** | Synchroniser ton héros entre tes appareils : apparence, muscles, objets, succès, réglages, historique des séances et, si tu as autorisé leur lecture, tes pas par jour des 14 derniers jours. |
 | **Séances** | Exercice, date, volume (répétitions, durée, charge) et preuve de la séance : mode (déclarée, guidée, vérifiée par la caméra ou le podomètre), nombre de pas, fréquence cardiaque moyenne si elle vient de Health Connect ou Santé. Le serveur s'en sert pour vérifier que la séance est réaliste et calculer les classements. |
 | **Profil de héros** | Nom de héros, niveau, code ami, et la carte d'aventurier que tu choisis de montrer (décor, devise, trois exploits au plus). |
 | **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). |
 | **Signalements** | Si tu signales un message ou un joueur : le motif, ton détail facultatif, le nom du héros signalé et, pour un message, une copie de ce message et des 10 précédents de la discussion. Seule l'équipe du jeu les lit ; le joueur signalé ne sait pas qui l'a signalé. |
+| **Bugs et idées** | Si tu nous écris depuis « Un bug, une idée ? » : ton message, l'endroit du jeu concerné, ta langue et si tu acceptes une réponse par e-mail. Pour un bug seulement : la version du jeu, le modèle de ton téléphone et la version de son système, affichés avant l'envoi. Seule l'équipe du jeu les lit. |
 | **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »). |
 | **Notifications** | L'identifiant de notification de ton téléphone, ta langue, et si tu acceptes les notifications sociales, pour te prévenir d'une invitation, d'une demande d'ami ou d'un message. |
 | **Relevés de la caméra** (seulement si tu actives le mode réglage de la caméra) | Les angles de tes articulations pendant une série, **sans aucune image**, pour améliorer le comptage des répétitions. |
@@ -45,8 +51,8 @@ téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app effac
 
 Les autres joueurs connectés voient seulement : ton **nom de héros**, ton **niveau**, ton **code ami**, l'apparence et
 l'équipement de ton héros, tes succès et ta carte d'aventurier, ainsi que ta place dans les classements et le raid.
-Tes amis voient aussi quand tu étais en ligne, et les messages que tu leur envoies. **Ton adresse e-mail n'est jamais
-montrée aux autres joueurs.**
+Tes amis voient aussi quand tu étais en ligne, et les messages que tu leur envoies. **Ton adresse e-mail, ton nom
+et ta photo Google ne sont jamais montrés aux autres joueurs.**
 
 Le « contrat d'honneur » (section Fun des Paramètres) est facultatif : si tu l'actives et que tu manques ton objectif de
 la semaine, le message que tu as choisi à l'avance est envoyé à l'ami que tu as désigné.
@@ -69,8 +75,8 @@ compris leurs exigences d'utilisation limitée.
 - **Exécution du service** que tu demandes : compte, sauvegarde, amis, groupes, discussion, classements, notifications.
 - **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les
   réglages du téléphone.
-- **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs)
-  et modération (traitement des signalements).
+- **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs),
+  modération (traitement des signalements) et amélioration du jeu (bugs et idées que tu nous envoies).
 
 ## 6. Qui d'autre traite tes données
 
@@ -91,11 +97,13 @@ contractuelles (clauses contractuelles types de la Commission européenne ou cad
 - Tes données de compte sont gardées **tant que ton compte existe**.
 - Les discussions de groupe sont effacées **24 heures après la fin de la séance de groupe**.
 - Les signalements sont gardés **un an au plus**, le temps de la modération.
+- Les bugs et idées que tu envoies sont gardés **un an au plus**, et effacés avec ton compte si tu le supprimes.
 - Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, blocages,
   groupes créés, messages, présence, identifiants de notification, relevés de la caméra et signalements faits contre
   toi. Seuls les signalements que tu as envoyés restent jusqu'à leur effacement, sans lien avec ton compte (la copie
   de la discussion peut encore montrer ton nom de héros).
-- Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app.
+- Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app. Si la sauvegarde Google de ton
+  téléphone est activée, la copie gardée dans ton compte Google se gère dans les réglages de ton téléphone (partie 2).
 
 ## 8. Tes droits
 

@@ -27,11 +27,12 @@ Si tu n'as plus l'app ou plus ton téléphone :
 
 Tout ce qui est en ligne, **définitivement** :
 
-- ton adresse e-mail et ton compte ;
-- ta sauvegarde en ligne, tes séances, tes records et ton profil de héros (nom, niveau, code ami, carte d'aventurier) ;
+- ton adresse e-mail et ton compte, avec le nom et la photo Google qui y sont gardés si tu te connectais avec Google ;
+- ta sauvegarde en ligne (pas par jour compris), tes séances, tes records et ton profil de héros (nom, niveau, code ami, carte d'aventurier) ;
 - tes amis, tes blocages, les groupes que tu as créés, tes messages et tes discussions avec tes amis ;
 - ta place dans les classements et le raid ;
 - ta présence (« en ligne »), tes identifiants de notification et tes relevés de la caméra ;
+- les bugs et les idées que tu nous as envoyés depuis le jeu ;
 - les signalements faits contre toi.
 
 Rien d'autre n'est conservé après la suppression, et le compte ne peut pas être récupéré.
@@ -39,7 +40,8 @@ Rien d'autre n'est conservé après la suppression, et le compte ne peut pas êt
 ## Ce qui reste
 
 - **La partie enregistrée sur ton téléphone**, si tu as choisi de la garder (ou si tu passes par e-mail) : elle
-  disparaît quand tu désinstalles l'app.
+  disparaît quand tu désinstalles l'app. Si la sauvegarde Google de ton téléphone est activée, une copie peut rester
+  dans ton propre compte Google : elle s'efface dans les réglages de ton téléphone.
 - **Ta voix de coach et ton cri de victoire** n'ont jamais quitté ton téléphone : ils disparaissent aussi avec l'app.
 - **Les signalements que tu as envoyés** restent pour la modération, sans lien avec ton compte (la copie de la
   discussion peut encore montrer ton nom de héros), et sont effacés au bout d'un an au plus.
