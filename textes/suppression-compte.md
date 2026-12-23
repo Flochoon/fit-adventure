@@ -47,11 +47,9 @@ Rien d'autre n'est conservé après la suppression, et le compte ne peut pas êt
   discussion peut encore montrer ton nom de héros), et sont effacés au bout d'un an au plus.
 - Les e-mails échangés pour ta demande de suppression sont gardés le temps de la traiter.
 
-## Effacer seulement une partie de tes données
+## Relevés de la caméra
 
-Tu peux aussi demander l'effacement de certaines données sans supprimer ton compte (par exemple tes séances ou tes
-relevés de la caméra), par e-mail à **fit.adventure.app@gmail.com** depuis l'adresse de ton compte. Les relevés de la
-caméra gardés sur le téléphone s'effacent depuis l'app (*Paramètres → Voir les relevés → Effacer les relevés du
-téléphone*) ; ceux envoyés à ton compte s'effacent par e-mail ou avec la suppression du compte.
+Les relevés de la caméra gardés sur ton téléphone s'effacent depuis l'app, sans supprimer ton compte (*Paramètres → Voir
+les relevés → Effacer les relevés du téléphone*). Ceux envoyés à ton compte sont effacés avec lui.
 
 Pour en savoir plus : [politique de confidentialité](./confidentialite.md).

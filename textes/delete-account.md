@@ -47,11 +47,9 @@ Nothing else is kept after deletion, and the account cannot be recovered.
   show your hero name), and are erased after one year at most.
 - The emails exchanged about your deletion request are kept while it is being handled.
 
-## Erasing only part of your data
+## Camera readings
 
-You can also ask for some data to be erased without deleting your account (for example your workouts or your camera
-readings), by email to **fit.adventure.app@gmail.com** from your account's address. Camera readings kept on the phone
-can be erased in the app (*Settings → See the readings → Clear readings on this phone*); those sent to your account are
-erased by email or with the account deletion.
+Camera readings kept on your phone can be erased in the app, without deleting your account (*Settings → See the
+readings → Clear readings on this phone*). Those sent to your account are erased with it.
 
 To learn more: [privacy policy](./privacy.md).
