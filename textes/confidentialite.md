@@ -4,7 +4,8 @@
 
 FitAdventure est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
 données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
-ton téléphone, il n'y a ni publicité, ni outil de mesure d'audience, ni revente de données.**
+ton téléphone, il n'y a ni publicité, ni outil de mesure d'audience, ni revente de données.** Sur
+Android, l'outil qui repère ta posture envoie à Google des diagnostics techniques, jamais d'image (partie 6).
 
 ## 1. Qui est responsable de tes données
 
@@ -26,7 +27,7 @@ n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Goo
 
 | Donnée | À quoi elle sert | Ce qui en sort |
 |---|---|---|
-| **Caméra** | Compter tes répétitions (squats, pompes…). L'image est analysée en direct sur le téléphone. | **Aucune image ni vidéo** n'est enregistrée ou envoyée. |
+| **Caméra** | Compter tes répétitions (squats, pompes…). L'image est analysée en direct sur le téléphone. | **Aucune image ni vidéo** n'est enregistrée ou envoyée. Sur Android, l'outil de détection de Google (ML Kit) envoie à Google des diagnostics techniques, avec ou sans compte (voir partie 6). |
 | **Micro** | Enregistrer, si tu le veux, ta propre voix de coach et ton cri de victoire. | Les enregistrements restent sur le téléphone. |
 | **Podomètre** | Compter tes pas pendant une marche ou une course pour la certifier et, si tu allumes le « Compteur de pas », ceux de la journée. Sur Android, un suivi continue écran éteint pendant la séance, avec une notification visible, et s'arrête avec elle ; le « Compteur de pas » reste allumé, avec sa propre notification, jusqu'à ce que tu l'arrêtes. | Sans compte, rien. Avec un compte, le nombre de pas de la séance et les pas de la journée (voir plus bas). Aucune position GPS n'est utilisée. |
 | **Health Connect** (Android) / **Santé** (iPhone) | Lire, avec ton accord, tes entraînements, ta distance, ta fréquence cardiaque et tes pas, pour certifier tes séances de cardio et faire progresser ton héros. | Le jeu n'écrit rien dans ces apps. Voir plus bas ce qui part avec une séance et avec la sauvegarde. |
@@ -76,7 +77,8 @@ compris leurs exigences d'utilisation limitée.
 - **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les
   réglages du téléphone.
 - **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs),
-  modération (traitement des signalements) et amélioration du jeu (bugs et idées que tu nous envoies).
+  modération (traitement des signalements), amélioration du jeu (bugs et idées que tu nous envoies) et
+  diagnostics techniques de l'outil de détection de posture (ML Kit, sur Android).
 
 ## 6. Qui d'autre traite tes données
 
@@ -87,6 +89,7 @@ Le jeu ne partage tes données qu'avec les prestataires techniques nécessaires 
 | **Supabase** | Hébergement du serveur et de la base de données (Union européenne, en Irlande), envoi des e-mails de connexion. |
 | **Google** (Firebase Cloud Messaging) | Acheminer les notifications vers ton téléphone ; l'aperçu d'une notification (par exemple le nom d'un ami et le début de son message) transite par ce service. |
 | **Google** (connexion avec Google) | Te connecter avec ton compte Google, si tu choisis cette option. |
+| **Google** (ML Kit, sur Android) | Repérer ta posture sur l'image de la caméra, directement sur ton téléphone. ML Kit envoie à Google, pour ses diagnostics et ses statistiques d'utilisation : le modèle de ton téléphone et la version de son système, le nom et la version de l'app, un identifiant propre à l'installation du jeu, et des mesures techniques (temps de calcul, taille des données traitées, réglages, erreurs). Aucune image n'est envoyée, et le jeu ne transmet à ML Kit ni ton nom, ni ton e-mail, ni ton compte. |
 | **Expo** (EAS Update) | Télécharger les mises à jour du jeu ; reçoit des informations techniques (version de l'app, type d'appareil, adresse IP). |
 
 Certains de ces prestataires sont établis aux États-Unis ; les transferts sont encadrés par leurs garanties

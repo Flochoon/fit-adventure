@@ -4,7 +4,8 @@
 
 FitAdventure is a fitness game: your real workouts make your hero stronger. This page explains which data the game
 uses, why, where it goes and how to erase it. In short: **nothing the camera sees ever leaves your phone, and there are
-no ads, no audience measurement tools and no sale of data.**
+no ads, no audience measurement tools and no sale of data.** On Android, the tool that detects your posture sends Google
+technical diagnostics, never images (section 6).
 
 ## 1. Who is responsible for your data
 
@@ -26,7 +27,7 @@ access it. You can turn it off or erase it in your phone's Google settings.
 
 | Data | What it is for | What leaves the phone |
 |---|---|---|
-| **Camera** | Counting your reps (squats, push-ups…). The image is analysed live on the phone. | **No image or video** is ever saved or sent. |
+| **Camera** | Counting your reps (squats, push-ups…). The image is analysed live on the phone. | **No image or video** is ever saved or sent. On Android, Google's detection tool (ML Kit) sends Google technical diagnostics, with or without an account (see section 6). |
 | **Microphone** | Recording, if you want to, your own coach voice and victory shout. | The recordings stay on the phone. |
 | **Pedometer** | Counting your steps during a walk or run to certify it and, if you turn on the "Step counter", your steps for the day. On Android, tracking continues with the screen off during the workout, with a visible notification, and stops with it; the "Step counter" stays on, with its own notification, until you stop it. | Without an account, nothing. With an account, the step count of the workout and your daily steps (see below). No GPS location is used. |
 | **Health Connect** (Android) / **Health** (iPhone) | Reading, with your permission, your workouts, distance, heart rate and steps, to certify your cardio workouts and make your hero progress. | The game writes nothing to these apps. See below for what is sent with a workout and with the save. |
@@ -75,7 +76,8 @@ Limited Use requirements.
 - **Consent**: camera, microphone, health data, notifications. You can withdraw it at any time in your phone's
   settings.
 - **Legitimate interest**: game security (workout checks, message rate limit, blocking players), moderation
-  (handling reports) and improving the game (bugs and ideas you send us).
+  (handling reports), improving the game (bugs and ideas you send us) and technical
+  diagnostics from the posture detection tool (ML Kit, on Android).
 
 ## 6. Who else processes your data
 
@@ -86,6 +88,7 @@ The game only shares your data with the technical providers it needs to work:
 | **Supabase** | Hosting the server and database (European Union, in Ireland), sending sign-in emails. |
 | **Google** (Firebase Cloud Messaging) | Delivering notifications to your phone; a notification's preview (for example a friend's name and the start of their message) passes through this service. |
 | **Google** (Sign in with Google) | Signing you in with your Google account, if you choose this option. |
+| **Google** (ML Kit, on Android) | Detecting your posture in the camera image, directly on your phone. ML Kit sends Google, for its diagnostics and usage analytics: your phone's model and system version, the app's name and version, an identifier specific to this installation of the game, and technical measurements (processing time, size of the data processed, settings, errors). No image is sent, and the game does not give ML Kit your name, your email or your account. |
 | **Expo** (EAS Update) | Downloading game updates; receives technical information (app version, device type, IP address). |
 
 Some of these providers are based in the United States; transfers are covered by their contractual safeguards

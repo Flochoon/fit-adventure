@@ -52,7 +52,7 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <main>
 <h1>FitAdventure Privacy Policy</h1>
 <p><em>Last updated: December 23, 2026</em></p>
-<p>FitAdventure is a fitness game: your real workouts make your hero stronger. This page explains which data the game uses, why, where it goes and how to erase it. In short: <strong>nothing the camera sees ever leaves your phone, and there are no ads, no audience measurement tools and no sale of data.</strong></p>
+<p>FitAdventure is a fitness game: your real workouts make your hero stronger. This page explains which data the game uses, why, where it goes and how to erase it. In short: <strong>nothing the camera sees ever leaves your phone, and there are no ads, no audience measurement tools and no sale of data.</strong> On Android, the tool that detects your posture sends Google technical diagnostics, never images (section 6).</p>
 <h2>1. Who is responsible for your data</h2>
 <p>FitAdventure is developed by Florentin Lochon, an independent developer based in France. For any question or request about your data: <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong></p>
 <h2>2. Playing without an account</h2>
@@ -63,7 +63,7 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <div class="table"><table>
 <thead><tr><th>Data</th><th>What it is for</th><th>What leaves the phone</th></tr></thead>
 <tbody>
-<tr><td data-label="Data"><strong>Camera</strong></td><td data-label="What it is for">Counting your reps (squats, push-ups…). The image is analysed live on the phone.</td><td data-label="What leaves the phone"><strong>No image or video</strong> is ever saved or sent.</td></tr>
+<tr><td data-label="Data"><strong>Camera</strong></td><td data-label="What it is for">Counting your reps (squats, push-ups…). The image is analysed live on the phone.</td><td data-label="What leaves the phone"><strong>No image or video</strong> is ever saved or sent. On Android, Google's detection tool (ML Kit) sends Google technical diagnostics, with or without an account (see section 6).</td></tr>
 <tr><td data-label="Data"><strong>Microphone</strong></td><td data-label="What it is for">Recording, if you want to, your own coach voice and victory shout.</td><td data-label="What leaves the phone">The recordings stay on the phone.</td></tr>
 <tr><td data-label="Data"><strong>Pedometer</strong></td><td data-label="What it is for">Counting your steps during a walk or run to certify it and, if you turn on the "Step counter", your steps for the day. On Android, tracking continues with the screen off during the workout, with a visible notification, and stops with it; the "Step counter" stays on, with its own notification, until you stop it.</td><td data-label="What leaves the phone">Without an account, nothing. With an account, the step count of the workout and your daily steps (see below). No GPS location is used.</td></tr>
 <tr><td data-label="Data"><strong>Health Connect</strong> (Android) / <strong>Health</strong> (iPhone)</td><td data-label="What it is for">Reading, with your permission, your workouts, distance, heart rate and steps, to certify your cardio workouts and make your hero progress.</td><td data-label="What leaves the phone">The game writes nothing to these apps. See below for what is sent with a workout and with the save.</td></tr>
@@ -95,7 +95,7 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <ul>
 <li><strong>Performance of the service</strong> you ask for: account, save, friends, groups, chat, rankings, notifications.</li>
 <li><strong>Consent</strong>: camera, microphone, health data, notifications. You can withdraw it at any time in your phone's settings.</li>
-<li><strong>Legitimate interest</strong>: game security (workout checks, message rate limit, blocking players), moderation (handling reports) and improving the game (bugs and ideas you send us).</li>
+<li><strong>Legitimate interest</strong>: game security (workout checks, message rate limit, blocking players), moderation (handling reports), improving the game (bugs and ideas you send us) and technical diagnostics from the posture detection tool (ML Kit, on Android).</li>
 </ul>
 <h2>6. Who else processes your data</h2>
 <p>The game only shares your data with the technical providers it needs to work:</p>
@@ -105,6 +105,7 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <tr><td data-label="Provider"><strong>Supabase</strong></td><td data-label="Role">Hosting the server and database (European Union, in Ireland), sending sign-in emails.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Firebase Cloud Messaging)</td><td data-label="Role">Delivering notifications to your phone; a notification's preview (for example a friend's name and the start of their message) passes through this service.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Sign in with Google)</td><td data-label="Role">Signing you in with your Google account, if you choose this option.</td></tr>
+<tr><td data-label="Provider"><strong>Google</strong> (ML Kit, on Android)</td><td data-label="Role">Detecting your posture in the camera image, directly on your phone. ML Kit sends Google, for its diagnostics and usage analytics: your phone's model and system version, the app's name and version, an identifier specific to this installation of the game, and technical measurements (processing time, size of the data processed, settings, errors). No image is sent, and the game does not give ML Kit your name, your email or your account.</td></tr>
 <tr><td data-label="Provider"><strong>Expo</strong> (EAS Update)</td><td data-label="Role">Downloading game updates; receives technical information (app version, device type, IP address).</td></tr>
 </tbody></table></div>
 <p>Some of these providers are based in the United States; transfers are covered by their contractual safeguards (European Commission standard contractual clauses or the EU–US Data Privacy Framework).</p>
