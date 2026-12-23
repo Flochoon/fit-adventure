@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete your FitAdventure account</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; script-src 'self'; connect-src https://rrnpyzfzqbpcofeuywfu.supabase.co">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="icon.png">
 <style>
@@ -11,7 +12,7 @@
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans.ttf); font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-bold.ttf); font-weight: 700; font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-italic.ttf); font-style: italic; font-display: swap; }
-:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --gold-dim: #8C7444; --seam: #3A4A40; }
+:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --ember: #FFB184; --gold-dim: #8C7444; --seam: #3A4A40; }
 * { box-sizing: border-box; }
 html { background: var(--night); }
 body { margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 'Alegreya Sans', system-ui, sans-serif;
@@ -39,6 +40,34 @@ th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-botto
 th { font-weight: 700; color: var(--gold); background: rgba(216,180,106,.07); }
 tr:last-child td { border-bottom: 0; }
 td:first-child { width: 32%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--crystal); outline-offset: 3px; }
+h1:focus { outline: none; }
+#demande, #etape { max-width: 460px; }
+#demande label { display: block; color: var(--dim); font-size: 16px; }
+#demande input { width: 100%; height: 50px; margin: 4px 0 14px; padding: 0 14px; border: 1px solid var(--gold-dim); border-radius: 2px;
+  background: #0A1B1E; color: var(--ink); font: inherit; }
+#demande input::placeholder { color: var(--dim); opacity: 1; }
+.bouton { display: block; width: 100%; min-height: 54px; margin: 0 0 14px; padding: 8px 24px; border: 0; cursor: pointer; font: 21px/1.2 Forum, serif;
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%); }
+.bouton:focus-visible { outline-color: currentColor; outline-offset: -6px; }
+.principal { background: var(--crystal); color: var(--night); }
+.danger { background: var(--ember); color: #3A2119; }
+.calme { background: #24464A; color: var(--ink); }
+.bouton:disabled { background: #22343A; color: var(--dim); cursor: default; }
+.lien { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.note { color: var(--dim); }
+.erreur { margin: 0 0 14px; color: var(--ember); }
+.erreur:empty { display: none; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.choix, .accord { display: flex; gap: 12px; cursor: pointer; }
+.choix { margin: 0 0 12px; padding: 14px; border: 1px solid var(--seam); background: #0F2629; line-height: 1.35; }
+.choix:has(input:checked) { border-color: var(--ember); background: #3A2119; }
+.choix:has(input:focus-visible) { outline: 2px solid var(--crystal); outline-offset: 2px; }
+.choix strong, .choix span span { display: block; }
+.choix input, .accord input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); }
+.accord { align-items: center; min-height: 48px; margin: 4px 0 14px; line-height: 1.35; }
 footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--dim); font-size: 14px; }
 @media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 32px; } nav { font-size: 14px; text-align: right; }
   table, tbody, tr, td { display: block; width: auto; } thead { display: none; }
@@ -50,23 +79,26 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <body>
 <header><img src="icon.png" alt=""><a href="index.html">FitAdventure</a><nav><a href="privacy.html">Privacy</a> · <a href="suppression-compte.html" hreflang="fr" lang="fr">Français</a></nav></header>
 <main>
+<div id="page">
 <h1>Delete your FitAdventure account</h1>
-<p>FitAdventure, developed by Florentin Lochon. You can delete your account and all the data linked to it at any time, with or without the app.</p>
-<h2>From the app (immediate)</h2>
+<p>FitAdventure, developed by Florentin Lochon. You can delete your account at any time, with or without the game. Everything online is erased right away, for good.</p>
+<h2 id="with-the-game">With the game</h2>
 <ol>
 <li>Open <strong>Settings</strong>, then tap your account at the top of the screen.</li>
 <li>At the bottom of the Account screen, tap <strong>Delete my account</strong>.</li>
 <li>Confirm with <strong>Delete for good</strong>.</li>
 </ol>
-<p>Deletion is immediate. A checkbox lets you choose to keep or also erase the game saved on your phone (if you keep it, you go on playing without an account).</p>
-<h2>Without the app (by email)</h2>
-<p>If you no longer have the app or your phone:</p>
-<ol>
-<li>Send an email to <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong> <strong>from the address linked to your account</strong> (your Gmail address if you signed in with Google), with the subject <strong>"Account deletion"</strong>.</li>
-<li>For your security, requests from any other address are not processed: this stops anyone from deleting another player's account. If in doubt, you may be asked to confirm by replying to an email.</li>
-<li>Your account is deleted <strong>within 30 days at most</strong> (in practice, within a few days), and you get a confirmation by email.</li>
-</ol>
-<h2>What is erased</h2>
+<p>A checkbox lets you choose to keep or also erase the game stored on your phone (if you keep it, you continue playing without an account).</p>
+<h2 id="without-the-game">Without the game</h2>
+<p>Get a link by email to delete your account here, or to start over while keeping it. Did you sign in with Google? Enter your Gmail address.</p>
+<form id="demande" novalidate>
+<label for="email">Account email address</label>
+<input id="email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" required placeholder="you@email.com">
+<button class="bouton principal" disabled>Send me the link</button>
+<p id="demande-erreur" class="erreur" role="alert"></p>
+<noscript><p class="note">Turn on JavaScript in your browser to use this form.</p></noscript>
+</form>
+<h2 id="what-is-erased">What is erased</h2>
 <p>Everything online, <strong>for good</strong>:</p>
 <ul>
 <li>your email address and your account, with the Google name and photo kept in it if you signed in with Google;</li>
@@ -78,17 +110,21 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <li>the reports made against you.</li>
 </ul>
 <p>Nothing else is kept after deletion, and the account cannot be recovered.</p>
-<h2>What remains</h2>
+<h2 id="what-remains">What remains</h2>
 <ul>
-<li><strong>The game saved on your phone</strong>, if you chose to keep it (or if you go through email): it disappears when you uninstall the app. If your phone's Google backup is on, a copy may remain in your own Google account: you can erase it in your phone's settings.</li>
+<li><strong>The game saved on your phone</strong>, if you chose to keep it (or if you use this page): it disappears when you uninstall the app. If your phone's Google backup is on, a copy may remain in your own Google account: you can erase it in your phone's settings.</li>
 <li><strong>Your coach voice and victory shout</strong> never left your phone: they also disappear with the app.</li>
 <li><strong>The reports you sent</strong> remain for moderation, no longer linked to your account (the copy of the chat may still show your hero name), and are erased after one year at most.</li>
-<li>The emails exchanged about your deletion request are kept while it is being handled.</li>
 </ul>
-<h2>Camera readings</h2>
+<h2 id="if-you-start-over">If you start over</h2>
+<p>Your hero, workouts, records, gold, programs, settings, place in the rankings and the camera readings sent online are erased. You keep your account, email address, friend code, friends, blocks and chats. In the game: <em>Settings → your account → Start over</em>.</p>
+<h2 id="camera-readings">Camera readings</h2>
 <p>Camera readings kept on your phone can be erased in the app, without deleting your account (<em>Settings → See the readings → Clear readings on this phone</em>). Those sent to your account are erased with it.</p>
 <p>To learn more: <a href="privacy.html">privacy policy</a>.</p>
+</div>
+<div id="etape" hidden></div>
 </main>
 <footer>FitAdventure · <a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></footer>
+<script src="compte.js"></script>
 </body>
 </html>

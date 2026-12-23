@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FitAdventure Privacy Policy</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="icon.png">
 <style>
@@ -11,7 +12,7 @@
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans.ttf); font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-bold.ttf); font-weight: 700; font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-italic.ttf); font-style: italic; font-display: swap; }
-:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --gold-dim: #8C7444; --seam: #3A4A40; }
+:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --ember: #FFB184; --gold-dim: #8C7444; --seam: #3A4A40; }
 * { box-sizing: border-box; }
 html { background: var(--night); }
 body { margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 'Alegreya Sans', system-ui, sans-serif;
@@ -39,6 +40,34 @@ th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-botto
 th { font-weight: 700; color: var(--gold); background: rgba(216,180,106,.07); }
 tr:last-child td { border-bottom: 0; }
 td:first-child { width: 32%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--crystal); outline-offset: 3px; }
+h1:focus { outline: none; }
+#demande, #etape { max-width: 460px; }
+#demande label { display: block; color: var(--dim); font-size: 16px; }
+#demande input { width: 100%; height: 50px; margin: 4px 0 14px; padding: 0 14px; border: 1px solid var(--gold-dim); border-radius: 2px;
+  background: #0A1B1E; color: var(--ink); font: inherit; }
+#demande input::placeholder { color: var(--dim); opacity: 1; }
+.bouton { display: block; width: 100%; min-height: 54px; margin: 0 0 14px; padding: 8px 24px; border: 0; cursor: pointer; font: 21px/1.2 Forum, serif;
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%); }
+.bouton:focus-visible { outline-color: currentColor; outline-offset: -6px; }
+.principal { background: var(--crystal); color: var(--night); }
+.danger { background: var(--ember); color: #3A2119; }
+.calme { background: #24464A; color: var(--ink); }
+.bouton:disabled { background: #22343A; color: var(--dim); cursor: default; }
+.lien { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.note { color: var(--dim); }
+.erreur { margin: 0 0 14px; color: var(--ember); }
+.erreur:empty { display: none; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.choix, .accord { display: flex; gap: 12px; cursor: pointer; }
+.choix { margin: 0 0 12px; padding: 14px; border: 1px solid var(--seam); background: #0F2629; line-height: 1.35; }
+.choix:has(input:checked) { border-color: var(--ember); background: #3A2119; }
+.choix:has(input:focus-visible) { outline: 2px solid var(--crystal); outline-offset: 2px; }
+.choix strong, .choix span span { display: block; }
+.choix input, .accord input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); }
+.accord { align-items: center; min-height: 48px; margin: 4px 0 14px; line-height: 1.35; }
 footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--dim); font-size: 14px; }
 @media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 32px; } nav { font-size: 14px; text-align: right; }
   table, tbody, tr, td { display: block; width: auto; } thead { display: none; }
@@ -53,12 +82,12 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <h1>FitAdventure Privacy Policy</h1>
 <p><em>Last updated: December 23, 2026</em></p>
 <p>FitAdventure is a fitness game: your real workouts make your hero stronger. This page explains which data the game uses, why, where it goes and how to erase it. In short: <strong>nothing the camera sees ever leaves your phone, and there are no ads, no audience measurement tools and no sale of data.</strong> On Android, the tool that detects your posture sends Google technical diagnostics, never images (section 6).</p>
-<h2>1. Who is responsible for your data</h2>
+<h2 id="1-who-is-responsible-for-your-data">1. Who is responsible for your data</h2>
 <p>FitAdventure is developed by Florentin Lochon, an independent developer based in France. For any question or request about your data: <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong></p>
-<h2>2. Playing without an account</h2>
+<h2 id="2-playing-without-an-account">2. Playing without an account</h2>
 <p>An account is optional. Without one, your game (hero, workouts, progress, settings) stays <strong>on your phone only</strong> and nothing is sent to the game's server. Uninstalling the app erases it from your phone.</p>
 <p><strong>Your phone's Google backup (Android)</strong>: if you turned it on, Android may keep a copy of the app's data in your own Google account, with or without a FitAdventure account. This copy does not go through the game's server and we cannot access it. You can turn it off or erase it in your phone's Google settings.</p>
-<h2>3. What the game uses, and why</h2>
+<h2 id="3-what-the-game-uses-and-why">3. What the game uses, and why</h2>
 <h3>On your phone only</h3>
 <div class="table"><table>
 <thead><tr><th>Data</th><th>What it is for</th><th>What leaves the phone</th></tr></thead>
@@ -87,29 +116,30 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <h3>What other players see</h3>
 <p>Other signed-in players only see: your <strong>hero name</strong>, your <strong>level</strong>, your <strong>friend code</strong>, your hero's appearance and equipment, your achievements and adventurer card, and your place in the rankings and the raid. Your friends also see when you were last online, and the messages you send them. <strong>Your email address and your Google name and photo are never shown to other players.</strong></p>
 <p>The "Pact of honour" (Fun section of the Settings) is optional: if you turn it on and miss your weekly goal, the message you chose in advance is sent to the friend you picked.</p>
-<h2>4. Health data</h2>
+<h2 id="4-health-data">4. Health data</h2>
 <p>Your workouts, steps and heart rate are <strong>health data</strong>. The game only reads them with your explicit permission, given in the Android or iOS permission window, and only to run the game (certifying your workouts, making your hero progress, rankings). They are <strong>never</strong> used for advertising, and never sold or passed on to insurers, employers or data brokers.</p>
 <p>You can withdraw this permission at any time in the Health Connect or Health settings: the game keeps working, and your workouts are simply "guided" instead of "verified".</p>
 <p>The use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.</p>
-<h2>5. Legal bases (GDPR)</h2>
+<h2 id="5-legal-bases-gdpr">5. Legal bases (GDPR)</h2>
 <ul>
 <li><strong>Performance of the service</strong> you ask for: account, save, friends, groups, chat, rankings, notifications.</li>
 <li><strong>Consent</strong>: camera, microphone, health data, notifications. You can withdraw it at any time in your phone's settings.</li>
 <li><strong>Legitimate interest</strong>: game security (workout checks, message rate limit, blocking players), moderation (handling reports), improving the game (bugs and ideas you send us) and technical diagnostics from the posture detection tool (ML Kit, on Android).</li>
 </ul>
-<h2>6. Who else processes your data</h2>
+<h2 id="6-who-else-processes-your-data">6. Who else processes your data</h2>
 <p>The game only shares your data with the technical providers it needs to work:</p>
 <div class="table"><table>
 <thead><tr><th>Provider</th><th>Role</th></tr></thead>
 <tbody>
-<tr><td data-label="Provider"><strong>Supabase</strong></td><td data-label="Role">Hosting the server and database (European Union, in Ireland), sending sign-in emails.</td></tr>
+<tr><td data-label="Provider"><strong>Supabase</strong></td><td data-label="Role">Hosting the server and database (European Union, in Ireland).</td></tr>
+<tr><td data-label="Provider"><strong>Google</strong> (Gmail)</td><td data-label="Role">Sending the sign-in and account deletion emails: your email address and the link.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Firebase Cloud Messaging)</td><td data-label="Role">Delivering notifications to your phone; a notification's preview (for example a friend's name and the start of their message) passes through this service.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Sign in with Google)</td><td data-label="Role">Signing you in with your Google account, if you choose this option.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (ML Kit, on Android)</td><td data-label="Role">Detecting your posture in the camera image, directly on your phone. ML Kit sends Google, for its diagnostics and usage analytics: your phone's model and system version, the app's name and version, an identifier specific to this installation of the game, and technical measurements (processing time, size of the data processed, settings, errors). No image is sent, and the game does not give ML Kit your name, your email or your account.</td></tr>
 <tr><td data-label="Provider"><strong>Expo</strong> (EAS Update)</td><td data-label="Role">Downloading game updates; receives technical information (app version, device type, IP address).</td></tr>
 </tbody></table></div>
 <p>Some of these providers are based in the United States; transfers are covered by their contractual safeguards (European Commission standard contractual clauses or the EU–US Data Privacy Framework).</p>
-<h2>7. How long data is kept</h2>
+<h2 id="7-how-long-data-is-kept">7. How long data is kept</h2>
 <ul>
 <li>Your account data is kept <strong>as long as your account exists</strong>.</li>
 <li>Group chats are erased <strong>24 hours after the group workout ends</strong>.</li>
@@ -118,15 +148,16 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <li>When you delete your account, <strong>everything is erased immediately</strong>: save, workouts, profile, friends, blocks, groups you created, messages, presence, notification identifiers, camera readings and reports made against you. Only the reports you sent remain until they are erased, no longer linked to your account (the copy of the chat may still show your hero name).</li>
 <li>Data kept on your phone is erased when you uninstall the app. If your phone's Google backup is on, the copy kept in your Google account is managed in your phone's settings (part 2).</li>
 </ul>
-<h2>8. Your rights</h2>
+<h2 id="8-your-rights">8. Your rights</h2>
 <p>At any time, you can access your data, correct it, erase it, receive a copy of it, object to or restrict its use, and withdraw your consent. Write to <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong> from the address linked to your account; you will get an answer within one month at most.</p>
 <p><strong>Delete your account</strong>: in the app, <em>Settings → your account → Delete my account</em>. Without the app: <a href="delete-account.html">account deletion page</a>.</p>
+<p><strong>Start over</strong> while keeping your account and friends: <em>Settings → your account → Start over</em>, or the same page. Your game, workouts and online camera readings are erased right away.</p>
 <p>If you believe your rights are not respected, you can file a complaint with the French data protection authority, the <strong>CNIL</strong> (<a href="https://www.cnil.fr">www.cnil.fr</a>), or with the authority of your country.</p>
-<h2>9. Minimum age</h2>
+<h2 id="9-minimum-age">9. Minimum age</h2>
 <p>FitAdventure is meant for people <strong>13 and over</strong>. In France, users aged 13 to 15 need a parent's consent to create an account. If you think a younger child has created an account, write to us: it will be deleted.</p>
-<h2>10. Security</h2>
+<h2 id="10-security">10. Security</h2>
 <p>Exchanges with the server are encrypted (HTTPS). Each player can only read and change their own data; rankings, friends and chat go through server functions that only show what is needed. No password is stored: you sign in with a link sent by email or with Google.</p>
-<h2>11. Changes</h2>
+<h2 id="11-changes">11. Changes</h2>
 <p>The new version is published on this page. For an important change, you are told in the app or by email before it applies. The date at the top of the page shows the last update.</p>
 </main>
 <footer>FitAdventure · <a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></footer>

@@ -86,7 +86,8 @@ Le jeu ne partage tes données qu'avec les prestataires techniques nécessaires 
 
 | Prestataire | Rôle |
 |---|---|
-| **Supabase** | Hébergement du serveur et de la base de données (Union européenne, en Irlande), envoi des e-mails de connexion. |
+| **Supabase** | Hébergement du serveur et de la base de données (Union européenne, en Irlande). |
+| **Google** (Gmail) | Envoyer les e-mails de connexion et de suppression de compte : ton adresse e-mail et le lien. |
 | **Google** (Firebase Cloud Messaging) | Acheminer les notifications vers ton téléphone ; l'aperçu d'une notification (par exemple le nom d'un ami et le début de son message) transite par ce service. |
 | **Google** (connexion avec Google) | Te connecter avec ton compte Google, si tu choisis cette option. |
 | **Google** (ML Kit, sur Android) | Repérer ta posture sur l'image de la caméra, directement sur ton téléphone. ML Kit envoie à Google, pour ses diagnostics et ses statistiques d'utilisation : le modèle de ton téléphone et la version de son système, le nom et la version de l'app, un identifiant propre à l'installation du jeu, et des mesures techniques (temps de calcul, taille des données traitées, réglages, erreurs). Aucune image n'est envoyée, et le jeu ne transmet à ML Kit ni ton nom, ni ton e-mail, ni ton compte. |
@@ -116,6 +117,9 @@ l'adresse liée à ton compte ; tu reçois une réponse sous un mois au plus.
 
 **Supprimer ton compte** : dans l'app, *Paramètres → ton compte → Supprimer mon compte*. Sans l'app :
 [page de suppression du compte](./suppression-compte.md).
+
+**Repartir de zéro** en gardant ton compte et tes amis : *Paramètres → ton compte → Repartir de zéro*, ou la même page.
+Ta partie, tes séances et tes relevés de la caméra en ligne sont effacés tout de suite.
 
 Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la **CNIL**
 (www.cnil.fr).

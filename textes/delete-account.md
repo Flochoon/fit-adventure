@@ -1,27 +1,23 @@
 # Delete your FitAdventure account
 
-FitAdventure, developed by Florentin Lochon. You can delete your account and all the data linked to it at any time, with
-or without the app.
+FitAdventure, developed by Florentin Lochon. You can delete your account at any time, with or without the game. Everything
+online is erased right away, for good.
 
-## From the app (immediate)
+## With the game
 
 1. Open **Settings**, then tap your account at the top of the screen.
 2. At the bottom of the Account screen, tap **Delete my account**.
 3. Confirm with **Delete for good**.
 
-Deletion is immediate. A checkbox lets you choose to keep or also erase the game saved on your phone (if you keep it,
-you go on playing without an account).
+A checkbox lets you choose to keep or also erase the game stored on your phone (if you keep it, you continue playing
+without an account).
 
-## Without the app (by email)
+## Without the game
 
-If you no longer have the app or your phone:
+Get a link by email to delete your account here, or to start over while keeping it. Did you sign in with Google? Enter your
+Gmail address.
 
-1. Send an email to **fit.adventure.app@gmail.com** **from the address linked to your account** (your Gmail address
-   if you signed in with Google), with the subject **"Account deletion"**.
-2. For your security, requests from any other address are not processed: this stops anyone from deleting another
-   player's account. If in doubt, you may be asked to confirm by replying to an email.
-3. Your account is deleted **within 30 days at most** (in practice, within a few days), and you get a confirmation by
-   email.
+{{compte}}
 
 ## What is erased
 
@@ -39,13 +35,18 @@ Nothing else is kept after deletion, and the account cannot be recovered.
 
 ## What remains
 
-- **The game saved on your phone**, if you chose to keep it (or if you go through email): it disappears when you
+- **The game saved on your phone**, if you chose to keep it (or if you use this page): it disappears when you
   uninstall the app. If your phone's Google backup is on, a copy may remain in your own Google account: you can erase
   it in your phone's settings.
 - **Your coach voice and victory shout** never left your phone: they also disappear with the app.
 - **The reports you sent** remain for moderation, no longer linked to your account (the copy of the chat may still
   show your hero name), and are erased after one year at most.
-- The emails exchanged about your deletion request are kept while it is being handled.
+
+## If you start over
+
+Your hero, workouts, records, gold, programs, settings, place in the rankings and the camera readings sent online are
+erased. You keep your account, email address, friend code, friends, blocks and chats. In the game: *Settings → your
+account → Start over*.
 
 ## Camera readings
 

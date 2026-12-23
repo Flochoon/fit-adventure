@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politique de confidentialité de FitAdventure</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="icon.png">
 <style>
@@ -11,7 +12,7 @@
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans.ttf); font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-bold.ttf); font-weight: 700; font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-italic.ttf); font-style: italic; font-display: swap; }
-:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --gold-dim: #8C7444; --seam: #3A4A40; }
+:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --ember: #FFB184; --gold-dim: #8C7444; --seam: #3A4A40; }
 * { box-sizing: border-box; }
 html { background: var(--night); }
 body { margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 'Alegreya Sans', system-ui, sans-serif;
@@ -39,6 +40,34 @@ th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-botto
 th { font-weight: 700; color: var(--gold); background: rgba(216,180,106,.07); }
 tr:last-child td { border-bottom: 0; }
 td:first-child { width: 32%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--crystal); outline-offset: 3px; }
+h1:focus { outline: none; }
+#demande, #etape { max-width: 460px; }
+#demande label { display: block; color: var(--dim); font-size: 16px; }
+#demande input { width: 100%; height: 50px; margin: 4px 0 14px; padding: 0 14px; border: 1px solid var(--gold-dim); border-radius: 2px;
+  background: #0A1B1E; color: var(--ink); font: inherit; }
+#demande input::placeholder { color: var(--dim); opacity: 1; }
+.bouton { display: block; width: 100%; min-height: 54px; margin: 0 0 14px; padding: 8px 24px; border: 0; cursor: pointer; font: 21px/1.2 Forum, serif;
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%); }
+.bouton:focus-visible { outline-color: currentColor; outline-offset: -6px; }
+.principal { background: var(--crystal); color: var(--night); }
+.danger { background: var(--ember); color: #3A2119; }
+.calme { background: #24464A; color: var(--ink); }
+.bouton:disabled { background: #22343A; color: var(--dim); cursor: default; }
+.lien { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.note { color: var(--dim); }
+.erreur { margin: 0 0 14px; color: var(--ember); }
+.erreur:empty { display: none; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.choix, .accord { display: flex; gap: 12px; cursor: pointer; }
+.choix { margin: 0 0 12px; padding: 14px; border: 1px solid var(--seam); background: #0F2629; line-height: 1.35; }
+.choix:has(input:checked) { border-color: var(--ember); background: #3A2119; }
+.choix:has(input:focus-visible) { outline: 2px solid var(--crystal); outline-offset: 2px; }
+.choix strong, .choix span span { display: block; }
+.choix input, .accord input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); }
+.accord { align-items: center; min-height: 48px; margin: 4px 0 14px; line-height: 1.35; }
 footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--dim); font-size: 14px; }
 @media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 32px; } nav { font-size: 14px; text-align: right; }
   table, tbody, tr, td { display: block; width: auto; } thead { display: none; }
@@ -53,12 +82,12 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <h1>Politique de confidentialité de FitAdventure</h1>
 <p><em>Dernière mise à jour : 23 décembre 2026</em></p>
 <p>FitAdventure est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : <strong>la caméra ne filme rien qui quitte ton téléphone, il n'y a ni publicité, ni outil de mesure d'audience, ni revente de données.</strong> Sur Android, l'outil qui repère ta posture envoie à Google des diagnostics techniques, jamais d'image (partie 6).</p>
-<h2>1. Qui est responsable de tes données</h2>
+<h2 id="1-qui-est-responsable-de-tes-donnees">1. Qui est responsable de tes données</h2>
 <p>FitAdventure est développé par Florentin Lochon, développeur indépendant, en France. Pour toute question ou demande sur tes données : <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong></p>
-<h2>2. Jouer sans compte</h2>
+<h2 id="2-jouer-sans-compte">2. Jouer sans compte</h2>
 <p>Le compte est facultatif. Sans compte, ta partie (héros, séances, progression, réglages) reste <strong>uniquement sur ton téléphone</strong> et rien n'est envoyé au serveur du jeu. Désinstaller l'app l'efface de ton téléphone.</p>
 <p><strong>Sauvegarde Google de ton téléphone (Android)</strong> : si tu l'as activée, Android peut garder une copie des données de l'app dans ton propre compte Google, avec ou sans compte FitAdventure. Cette copie ne passe pas par le serveur du jeu et nous n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Google de ton téléphone.</p>
-<h2>3. Ce que le jeu utilise, et pourquoi</h2>
+<h2 id="3-ce-que-le-jeu-utilise-et-pourquoi">3. Ce que le jeu utilise, et pourquoi</h2>
 <h3>Sur ton téléphone seulement</h3>
 <div class="table"><table>
 <thead><tr><th>Donnée</th><th>À quoi elle sert</th><th>Ce qui en sort</th></tr></thead>
@@ -87,29 +116,30 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <h3>Ce que les autres joueurs voient</h3>
 <p>Les autres joueurs connectés voient seulement : ton <strong>nom de héros</strong>, ton <strong>niveau</strong>, ton <strong>code ami</strong>, l'apparence et l'équipement de ton héros, tes succès et ta carte d'aventurier, ainsi que ta place dans les classements et le raid. Tes amis voient aussi quand tu étais en ligne, et les messages que tu leur envoies. <strong>Ton adresse e-mail, ton nom et ta photo Google ne sont jamais montrés aux autres joueurs.</strong></p>
 <p>Le « contrat d'honneur » (section Fun des Paramètres) est facultatif : si tu l'actives et que tu manques ton objectif de la semaine, le message que tu as choisi à l'avance est envoyé à l'ami que tu as désigné.</p>
-<h2>4. Données de santé</h2>
+<h2 id="4-donnees-de-sante">4. Données de santé</h2>
 <p>Tes séances, tes pas et ta fréquence cardiaque sont des <strong>données de santé</strong>. Le jeu ne les lit qu'avec ton accord explicite, donné dans la fenêtre d'autorisation d'Android ou d'iOS, et seulement pour faire fonctionner le jeu (certifier tes séances, faire progresser ton héros, classements). Elles ne servent <strong>jamais</strong> à de la publicité, ne sont ni vendues ni transmises à des assureurs, des employeurs ou des courtiers en données.</p>
 <p>Tu peux retirer cet accord à tout moment dans les réglages de Health Connect ou de Santé : le jeu continue de fonctionner, tes séances sont alors simplement « guidées » au lieu d'être « vérifiées ».</p>
 <p>L'utilisation des données reçues de Health Connect respecte les règles d'utilisation des données de Health Connect, y compris leurs exigences d'utilisation limitée.</p>
-<h2>5. Bases légales (RGPD)</h2>
+<h2 id="5-bases-legales-rgpd">5. Bases légales (RGPD)</h2>
 <ul>
 <li><strong>Exécution du service</strong> que tu demandes : compte, sauvegarde, amis, groupes, discussion, classements, notifications.</li>
 <li><strong>Consentement</strong> : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les réglages du téléphone.</li>
 <li><strong>Intérêt légitime</strong> : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs), modération (traitement des signalements), amélioration du jeu (bugs et idées que tu nous envoies) et diagnostics techniques de l'outil de détection de posture (ML Kit, sur Android).</li>
 </ul>
-<h2>6. Qui d'autre traite tes données</h2>
+<h2 id="6-qui-d-autre-traite-tes-donnees">6. Qui d'autre traite tes données</h2>
 <p>Le jeu ne partage tes données qu'avec les prestataires techniques nécessaires à son fonctionnement :</p>
 <div class="table"><table>
 <thead><tr><th>Prestataire</th><th>Rôle</th></tr></thead>
 <tbody>
-<tr><td data-label="Prestataire"><strong>Supabase</strong></td><td data-label="Rôle">Hébergement du serveur et de la base de données (Union européenne, en Irlande), envoi des e-mails de connexion.</td></tr>
+<tr><td data-label="Prestataire"><strong>Supabase</strong></td><td data-label="Rôle">Hébergement du serveur et de la base de données (Union européenne, en Irlande).</td></tr>
+<tr><td data-label="Prestataire"><strong>Google</strong> (Gmail)</td><td data-label="Rôle">Envoyer les e-mails de connexion et de suppression de compte : ton adresse e-mail et le lien.</td></tr>
 <tr><td data-label="Prestataire"><strong>Google</strong> (Firebase Cloud Messaging)</td><td data-label="Rôle">Acheminer les notifications vers ton téléphone ; l'aperçu d'une notification (par exemple le nom d'un ami et le début de son message) transite par ce service.</td></tr>
 <tr><td data-label="Prestataire"><strong>Google</strong> (connexion avec Google)</td><td data-label="Rôle">Te connecter avec ton compte Google, si tu choisis cette option.</td></tr>
 <tr><td data-label="Prestataire"><strong>Google</strong> (ML Kit, sur Android)</td><td data-label="Rôle">Repérer ta posture sur l'image de la caméra, directement sur ton téléphone. ML Kit envoie à Google, pour ses diagnostics et ses statistiques d'utilisation : le modèle de ton téléphone et la version de son système, le nom et la version de l'app, un identifiant propre à l'installation du jeu, et des mesures techniques (temps de calcul, taille des données traitées, réglages, erreurs). Aucune image n'est envoyée, et le jeu ne transmet à ML Kit ni ton nom, ni ton e-mail, ni ton compte.</td></tr>
 <tr><td data-label="Prestataire"><strong>Expo</strong> (EAS Update)</td><td data-label="Rôle">Télécharger les mises à jour du jeu ; reçoit des informations techniques (version de l'app, type d'appareil, adresse IP).</td></tr>
 </tbody></table></div>
 <p>Certains de ces prestataires sont établis aux États-Unis ; les transferts sont encadrés par leurs garanties contractuelles (clauses contractuelles types de la Commission européenne ou cadre de protection des données UE–États-Unis).</p>
-<h2>7. Durée de conservation</h2>
+<h2 id="7-duree-de-conservation">7. Durée de conservation</h2>
 <ul>
 <li>Tes données de compte sont gardées <strong>tant que ton compte existe</strong>.</li>
 <li>Les discussions de groupe sont effacées <strong>24 heures après la fin de la séance de groupe</strong>.</li>
@@ -118,15 +148,16 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <li>Quand tu supprimes ton compte, <strong>tout est effacé immédiatement</strong> : sauvegarde, séances, profil, amis, blocages, groupes créés, messages, présence, identifiants de notification, relevés de la caméra et signalements faits contre toi. Seuls les signalements que tu as envoyés restent jusqu'à leur effacement, sans lien avec ton compte (la copie de la discussion peut encore montrer ton nom de héros).</li>
 <li>Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app. Si la sauvegarde Google de ton téléphone est activée, la copie gardée dans ton compte Google se gère dans les réglages de ton téléphone (partie 2).</li>
 </ul>
-<h2>8. Tes droits</h2>
+<h2 id="8-tes-droits">8. Tes droits</h2>
 <p>Tu peux à tout moment accéder à tes données, les corriger, les effacer, en recevoir une copie, t'opposer à leur utilisation ou en limiter l'usage, et retirer ton consentement. Écris à <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong> depuis l'adresse liée à ton compte ; tu reçois une réponse sous un mois au plus.</p>
 <p><strong>Supprimer ton compte</strong> : dans l'app, <em>Paramètres → ton compte → Supprimer mon compte</em>. Sans l'app : <a href="suppression-compte.html">page de suppression du compte</a>.</p>
+<p><strong>Repartir de zéro</strong> en gardant ton compte et tes amis : <em>Paramètres → ton compte → Repartir de zéro</em>, ou la même page. Ta partie, tes séances et tes relevés de la caméra en ligne sont effacés tout de suite.</p>
 <p>Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la <strong>CNIL</strong> (<a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
-<h2>9. Âge minimum</h2>
+<h2 id="9-age-minimum">9. Âge minimum</h2>
 <p>FitAdventure s'adresse aux personnes de <strong>13 ans et plus</strong>. Entre 13 et 15 ans, la création d'un compte demande l'accord d'un parent. Si tu penses qu'un enfant plus jeune a créé un compte, écris-nous : il sera supprimé.</p>
-<h2>10. Sécurité</h2>
+<h2 id="10-securite">10. Sécurité</h2>
 <p>Les échanges avec le serveur sont chiffrés (HTTPS). Chaque joueur ne peut lire et modifier que ses propres données ; les classements, les amis et la discussion passent par des fonctions du serveur qui ne montrent que le nécessaire. Aucun mot de passe n'est stocké : la connexion se fait par lien envoyé par e-mail ou par Google.</p>
-<h2>11. Changements</h2>
+<h2 id="11-changements">11. Changements</h2>
 <p>La nouvelle version est publiée sur cette page. Pour un changement important, tu es prévenu dans l'app ou par e-mail avant qu'il s'applique. La date en haut de la page indique la dernière mise à jour.</p>
 </main>
 <footer>FitAdventure · <a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></footer>

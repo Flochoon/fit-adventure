@@ -1,6 +1,6 @@
 // Site public de FitAdventure (GitHub Pages, dossier docs/) : politique de confidentialité et suppression de compte,
-// en français et en anglais, construites depuis textes/*.md. HTML statique, polices du jeu hébergées sur place (aucune
-// requête vers un tiers), aucun script. Lancer : node build.mjs
+// en français et en anglais, construites depuis textes/*.md. HTML statique, polices du jeu hébergées sur place. Un seul
+// script (compte.js), sur les deux pages de suppression, qui ne parle qu'au serveur du jeu. Lancer : node build.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,7 +18,18 @@ const inline = (s) =>
     .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1">$1</a>')
     .replace(/(^|[\s(])(www\.cnil\.fr)/g, '$1<a href="https://$2">$2</a>');
 
-function render(md) {
+const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** Formulaire « recevoir un lien » (ligne {{compte}} d'un texte), animé par compte.js. */
+const accountForm = (fr) => `<form id="demande" novalidate>
+<label for="email">${fr ? 'Adresse e-mail du compte' : 'Account email address'}</label>
+<input id="email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" required placeholder="${fr ? 'ton@email.fr' : 'you@email.com'}">
+<button class="bouton principal" disabled>${fr ? 'Recevoir le lien' : 'Send me the link'}</button>
+<p id="demande-erreur" class="erreur" role="alert"></p>
+<noscript><p class="note">${fr ? 'Active JavaScript dans ton navigateur pour utiliser ce formulaire.' : 'Turn on JavaScript in your browser to use this form.'}</p></noscript>
+</form>\n`;
+
+function render(md, lang) {
   const lines = md.replace(/\r\n/g, '\n').split('\n');
   let html = '';
   let title = '';
@@ -26,9 +37,10 @@ function render(md) {
   while (i < lines.length) {
     const l = lines[i];
     if (!l.trim()) { i++; continue; }
+    if (l === '{{compte}}') { html += accountForm(lang === 'fr'); i++; continue; }
     if (l.startsWith('# ')) { title = l.slice(2); html += `<h1>${inline(title)}</h1>\n`; i++; continue; }
     if (l.startsWith('### ')) { html += `<h3>${inline(l.slice(4))}</h3>\n`; i++; continue; }
-    if (l.startsWith('## ')) { html += `<h2>${inline(l.slice(3))}</h2>\n`; i++; continue; }
+    if (l.startsWith('## ')) { html += `<h2 id="${slug(l.slice(3))}">${inline(l.slice(3))}</h2>\n`; i++; continue; }
     if (l.startsWith('|')) {
       const rows = [];
       while (i < lines.length && lines[i].startsWith('|')) rows.push(lines[i++]);
@@ -52,7 +64,7 @@ function render(md) {
       continue;
     }
     const para = [];
-    while (i < lines.length && lines[i].trim() && !/^(#|\||- |\d+\. )/.test(lines[i])) para.push(lines[i++].trim());
+    while (i < lines.length && lines[i].trim() && !/^(#|\||- |\d+\. |\{\{)/.test(lines[i])) para.push(lines[i++].trim());
     html += `<p>${inline(para.join(' '))}</p>\n`;
   }
   return { title, html };
@@ -63,7 +75,7 @@ const css = `
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans.ttf); font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-bold.ttf); font-weight: 700; font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-italic.ttf); font-style: italic; font-display: swap; }
-:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --gold-dim: #8C7444; --seam: #3A4A40; }
+:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --ember: #FFB184; --gold-dim: #8C7444; --seam: #3A4A40; }
 * { box-sizing: border-box; }
 html { background: var(--night); }
 body { margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 'Alegreya Sans', system-ui, sans-serif;
@@ -91,6 +103,34 @@ th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-botto
 th { font-weight: 700; color: var(--gold); background: rgba(216,180,106,.07); }
 tr:last-child td { border-bottom: 0; }
 td:first-child { width: 32%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--crystal); outline-offset: 3px; }
+h1:focus { outline: none; }
+#demande, #etape { max-width: 460px; }
+#demande label { display: block; color: var(--dim); font-size: 16px; }
+#demande input { width: 100%; height: 50px; margin: 4px 0 14px; padding: 0 14px; border: 1px solid var(--gold-dim); border-radius: 2px;
+  background: #0A1B1E; color: var(--ink); font: inherit; }
+#demande input::placeholder { color: var(--dim); opacity: 1; }
+.bouton { display: block; width: 100%; min-height: 54px; margin: 0 0 14px; padding: 8px 24px; border: 0; cursor: pointer; font: 21px/1.2 Forum, serif;
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%); }
+.bouton:focus-visible { outline-color: currentColor; outline-offset: -6px; }
+.principal { background: var(--crystal); color: var(--night); }
+.danger { background: var(--ember); color: #3A2119; }
+.calme { background: #24464A; color: var(--ink); }
+.bouton:disabled { background: #22343A; color: var(--dim); cursor: default; }
+.lien { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.note { color: var(--dim); }
+.erreur { margin: 0 0 14px; color: var(--ember); }
+.erreur:empty { display: none; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.choix, .accord { display: flex; gap: 12px; cursor: pointer; }
+.choix { margin: 0 0 12px; padding: 14px; border: 1px solid var(--seam); background: #0F2629; line-height: 1.35; }
+.choix:has(input:checked) { border-color: var(--ember); background: #3A2119; }
+.choix:has(input:focus-visible) { outline: 2px solid var(--crystal); outline-offset: 2px; }
+.choix strong, .choix span span { display: block; }
+.choix input, .accord input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); }
+.accord { align-items: center; min-height: 48px; margin: 4px 0 14px; line-height: 1.35; }
 footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--dim); font-size: 14px; }
 @media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 32px; } nav { font-size: 14px; text-align: right; }
   table, tbody, tr, td { display: block; width: auto; } thead { display: none; }
@@ -107,12 +147,18 @@ const pages = [
   { md: 'delete-account.md', file: 'delete-account.html', lang: 'en', twin: 'suppression-compte.html', other: 'privacy.html', otherLabel: 'Privacy' },
 ];
 
-const shell = ({ lang, title, nav, body }) => `<!DOCTYPE html>
+/** Rien d'extérieur : le script du site, et le serveur du jeu pour les seules pages de suppression. */
+const SERVER = fs.readFileSync(path.join(root, 'compte.js'), 'utf8').match(/const API = '(https:\/\/[a-z0-9]+\.supabase\.co)'/)[1];
+const csp = (account) =>
+  `default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'${account ? `; script-src 'self'; connect-src ${SERVER}` : ''}`;
+
+const shell = ({ lang, title, nav, body, account = false }) => `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
+<meta http-equiv="Content-Security-Policy" content="${csp(account)}">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="icon.png">
 <style>${css}</style>
@@ -120,18 +166,18 @@ const shell = ({ lang, title, nav, body }) => `<!DOCTYPE html>
 <body>
 <header><img src="icon.png" alt=""><a href="index.html">FitAdventure</a><nav>${nav}</nav></header>
 <main>
-${body}</main>
+${account ? `<div id="page">\n${body}</div>\n<div id="etape" hidden></div>\n` : body}</main>
 <footer>FitAdventure · <a href="mailto:${CONTACT}">${CONTACT}</a></footer>
-</body>
+${account ? '<script src="compte.js"></script>\n' : ''}</body>
 </html>
 `;
 
 for (const p of pages) {
-  const { title, html } = render(fs.readFileSync(path.join(root, 'textes', p.md), 'utf8'));
+  const { title, html } = render(fs.readFileSync(path.join(root, 'textes', p.md), 'utf8'), p.lang);
   const switchLabel = p.lang === 'fr' ? 'English' : 'Français';
   const switchLang = p.lang === 'fr' ? 'en' : 'fr';
   const nav = `<a href="${p.other}">${p.otherLabel}</a> · <a href="${p.twin}" hreflang="${switchLang}" lang="${switchLang}">${switchLabel}</a>`;
-  fs.writeFileSync(path.join(out, p.file), shell({ lang: p.lang, title, nav, body: html }));
+  fs.writeFileSync(path.join(out, p.file), shell({ lang: p.lang, title, nav, body: html, account: html.includes('id="demande"') }));
 }
 
 fs.writeFileSync(
@@ -155,5 +201,6 @@ fs.writeFileSync(
 `,
   }),
 );
+fs.copyFileSync(path.join(root, 'compte.js'), path.join(out, 'compte.js'));
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log('site construit :', fs.readdirSync(out).join(', '));

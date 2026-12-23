@@ -85,7 +85,8 @@ The game only shares your data with the technical providers it needs to work:
 
 | Provider | Role |
 |---|---|
-| **Supabase** | Hosting the server and database (European Union, in Ireland), sending sign-in emails. |
+| **Supabase** | Hosting the server and database (European Union, in Ireland). |
+| **Google** (Gmail) | Sending the sign-in and account deletion emails: your email address and the link. |
 | **Google** (Firebase Cloud Messaging) | Delivering notifications to your phone; a notification's preview (for example a friend's name and the start of their message) passes through this service. |
 | **Google** (Sign in with Google) | Signing you in with your Google account, if you choose this option. |
 | **Google** (ML Kit, on Android) | Detecting your posture in the camera image, directly on your phone. ML Kit sends Google, for its diagnostics and usage analytics: your phone's model and system version, the app's name and version, an identifier specific to this installation of the game, and technical measurements (processing time, size of the data processed, settings, errors). No image is sent, and the game does not give ML Kit your name, your email or your account. |
@@ -115,6 +116,9 @@ an answer within one month at most.
 
 **Delete your account**: in the app, *Settings → your account → Delete my account*. Without the app:
 [account deletion page](./delete-account.md).
+
+**Start over** while keeping your account and friends: *Settings → your account → Start over*, or the same page. Your
+game, workouts and online camera readings are erased right away.
 
 If you believe your rights are not respected, you can file a complaint with the French data protection authority,
 the **CNIL** (www.cnil.fr), or with the authority of your country.

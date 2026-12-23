@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Supprimer ton compte FitAdventure</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; script-src 'self'; connect-src https://rrnpyzfzqbpcofeuywfu.supabase.co">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="icon.png">
 <style>
@@ -11,7 +12,7 @@
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans.ttf); font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-bold.ttf); font-weight: 700; font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-italic.ttf); font-style: italic; font-display: swap; }
-:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --gold-dim: #8C7444; --seam: #3A4A40; }
+:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --ember: #FFB184; --gold-dim: #8C7444; --seam: #3A4A40; }
 * { box-sizing: border-box; }
 html { background: var(--night); }
 body { margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 'Alegreya Sans', system-ui, sans-serif;
@@ -39,6 +40,34 @@ th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-botto
 th { font-weight: 700; color: var(--gold); background: rgba(216,180,106,.07); }
 tr:last-child td { border-bottom: 0; }
 td:first-child { width: 32%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--crystal); outline-offset: 3px; }
+h1:focus { outline: none; }
+#demande, #etape { max-width: 460px; }
+#demande label { display: block; color: var(--dim); font-size: 16px; }
+#demande input { width: 100%; height: 50px; margin: 4px 0 14px; padding: 0 14px; border: 1px solid var(--gold-dim); border-radius: 2px;
+  background: #0A1B1E; color: var(--ink); font: inherit; }
+#demande input::placeholder { color: var(--dim); opacity: 1; }
+.bouton { display: block; width: 100%; min-height: 54px; margin: 0 0 14px; padding: 8px 24px; border: 0; cursor: pointer; font: 21px/1.2 Forum, serif;
+  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%); }
+.bouton:focus-visible { outline-color: currentColor; outline-offset: -6px; }
+.principal { background: var(--crystal); color: var(--night); }
+.danger { background: var(--ember); color: #3A2119; }
+.calme { background: #24464A; color: var(--ink); }
+.bouton:disabled { background: #22343A; color: var(--dim); cursor: default; }
+.lien { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.note { color: var(--dim); }
+.erreur { margin: 0 0 14px; color: var(--ember); }
+.erreur:empty { display: none; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.choix, .accord { display: flex; gap: 12px; cursor: pointer; }
+.choix { margin: 0 0 12px; padding: 14px; border: 1px solid var(--seam); background: #0F2629; line-height: 1.35; }
+.choix:has(input:checked) { border-color: var(--ember); background: #3A2119; }
+.choix:has(input:focus-visible) { outline: 2px solid var(--crystal); outline-offset: 2px; }
+.choix strong, .choix span span { display: block; }
+.choix input, .accord input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); }
+.accord { align-items: center; min-height: 48px; margin: 4px 0 14px; line-height: 1.35; }
 footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--dim); font-size: 14px; }
 @media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 32px; } nav { font-size: 14px; text-align: right; }
   table, tbody, tr, td { display: block; width: auto; } thead { display: none; }
@@ -50,23 +79,26 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <body>
 <header><img src="icon.png" alt=""><a href="index.html">FitAdventure</a><nav><a href="confidentialite.html">Confidentialité</a> · <a href="delete-account.html" hreflang="en" lang="en">English</a></nav></header>
 <main>
+<div id="page">
 <h1>Supprimer ton compte FitAdventure</h1>
-<p>FitAdventure, développé par Florentin Lochon. Tu peux supprimer ton compte et toutes les données qui y sont liées à tout moment, avec ou sans l'app.</p>
-<h2>Depuis l'app (immédiat)</h2>
+<p>FitAdventure, développé par Florentin Lochon. Tu peux supprimer ton compte à tout moment, avec ou sans le jeu. Tout ce qui est en ligne est effacé tout de suite, et pour toujours.</p>
+<h2 id="avec-le-jeu">Avec le jeu</h2>
 <ol>
 <li>Ouvre <strong>Paramètres</strong>, puis touche ton compte en haut de l'écran.</li>
 <li>En bas de l'écran Compte, touche <strong>Supprimer mon compte</strong>.</li>
 <li>Confirme avec <strong>Supprimer définitivement</strong>.</li>
 </ol>
-<p>La suppression est immédiate. Une case te laisse choisir de garder ou d'effacer aussi la partie enregistrée sur ton téléphone (si tu la gardes, tu continues à jouer sans compte).</p>
-<h2>Sans l'app (par e-mail)</h2>
-<p>Si tu n'as plus l'app ou plus ton téléphone :</p>
-<ol>
-<li>Envoie un e-mail à <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong> <strong>depuis l'adresse liée à ton compte</strong> (ton adresse Gmail si tu te connectais avec Google), avec pour objet <strong>« Suppression de compte »</strong>.</li>
-<li>Pour ta sécurité, aucune demande venant d'une autre adresse n'est traitée : cela empêche quelqu'un de supprimer le compte d'un autre joueur. En cas de doute, une confirmation peut t'être demandée par retour d'e-mail.</li>
-<li>Ton compte est supprimé <strong>sous 30 jours au plus</strong> (en pratique, en quelques jours), et tu reçois une confirmation par e-mail.</li>
-</ol>
-<h2>Ce qui est effacé</h2>
+<p>Une case te laisse choisir de garder ou d'effacer aussi la partie enregistrée sur ton téléphone (si tu la gardes, tu continues à jouer sans compte).</p>
+<h2 id="sans-le-jeu">Sans le jeu</h2>
+<p>Reçois un lien par e-mail pour supprimer ton compte ici, ou repartir de zéro en le gardant. Tu te connectais avec Google ? Tape ton adresse Gmail.</p>
+<form id="demande" novalidate>
+<label for="email">Adresse e-mail du compte</label>
+<input id="email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" required placeholder="ton@email.fr">
+<button class="bouton principal" disabled>Recevoir le lien</button>
+<p id="demande-erreur" class="erreur" role="alert"></p>
+<noscript><p class="note">Active JavaScript dans ton navigateur pour utiliser ce formulaire.</p></noscript>
+</form>
+<h2 id="ce-qui-est-efface">Ce qui est effacé</h2>
 <p>Tout ce qui est en ligne, <strong>définitivement</strong> :</p>
 <ul>
 <li>ton adresse e-mail et ton compte, avec le nom et la photo Google qui y sont gardés si tu te connectais avec Google ;</li>
@@ -78,17 +110,21 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <li>les signalements faits contre toi.</li>
 </ul>
 <p>Rien d'autre n'est conservé après la suppression, et le compte ne peut pas être récupéré.</p>
-<h2>Ce qui reste</h2>
+<h2 id="ce-qui-reste">Ce qui reste</h2>
 <ul>
-<li><strong>La partie enregistrée sur ton téléphone</strong>, si tu as choisi de la garder (ou si tu passes par e-mail) : elle disparaît quand tu désinstalles l'app. Si la sauvegarde Google de ton téléphone est activée, une copie peut rester dans ton propre compte Google : elle s'efface dans les réglages de ton téléphone.</li>
+<li><strong>La partie enregistrée sur ton téléphone</strong>, si tu as choisi de la garder (ou si tu passes par cette page) : elle disparaît quand tu désinstalles l'app. Si la sauvegarde Google de ton téléphone est activée, une copie peut rester dans ton propre compte Google : elle s'efface dans les réglages de ton téléphone.</li>
 <li><strong>Ta voix de coach et ton cri de victoire</strong> n'ont jamais quitté ton téléphone : ils disparaissent aussi avec l'app.</li>
 <li><strong>Les signalements que tu as envoyés</strong> restent pour la modération, sans lien avec ton compte (la copie de la discussion peut encore montrer ton nom de héros), et sont effacés au bout d'un an au plus.</li>
-<li>Les e-mails échangés pour ta demande de suppression sont gardés le temps de la traiter.</li>
 </ul>
-<h2>Relevés de la caméra</h2>
+<h2 id="si-tu-repars-de-zero">Si tu repars de zéro</h2>
+<p>Ton héros, tes séances, tes records, ton or, tes programmes, tes réglages, ta place dans les classements et tes relevés de la caméra envoyés en ligne sont effacés. Tu gardes ton compte, ton adresse e-mail, ton code ami, tes amis, tes blocages et tes discussions. Dans le jeu : <em>Paramètres → ton compte → Repartir de zéro</em>.</p>
+<h2 id="releves-de-la-camera">Relevés de la caméra</h2>
 <p>Les relevés de la caméra gardés sur ton téléphone s'effacent depuis l'app, sans supprimer ton compte (<em>Paramètres → Voir les relevés → Effacer les relevés du téléphone</em>). Ceux envoyés à ton compte sont effacés avec lui.</p>
 <p>Pour en savoir plus : <a href="confidentialite.html">politique de confidentialité</a>.</p>
+</div>
+<div id="etape" hidden></div>
 </main>
 <footer>FitAdventure · <a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></footer>
+<script src="compte.js"></script>
 </body>
 </html>
