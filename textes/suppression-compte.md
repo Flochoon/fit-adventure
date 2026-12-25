@@ -25,13 +25,13 @@ Tout ce qui est en ligne, **définitivement** :
 
 - ton adresse e-mail et ton compte, avec le nom et la photo Google qui y sont gardés si tu te connectais avec Google ;
 - ta sauvegarde en ligne (pas par jour compris), tes séances, tes records et ton profil de héros (nom, niveau, code ami, carte d'aventurier) ;
-- tes amis, tes blocages, les groupes que tu as créés, tes messages et tes discussions avec tes amis ;
+- tes amis, tes demandes d'amis, tes blocages, les groupes que tu as créés, tes messages et tes discussions avec tes amis ;
 - ta place dans les classements et le raid ;
-- ta présence (« en ligne »), tes identifiants de notification et tes relevés de la caméra ;
+- ta présence (« en ligne »), tes connexions (date, adresse IP, type d'appareil), tes identifiants de notification et tes relevés de la caméra ;
 - les bugs et les idées que tu nous as envoyés depuis le jeu ;
 - les signalements faits contre toi.
 
-Rien d'autre n'est conservé après la suppression, et le compte ne peut pas être récupéré.
+Le compte ne peut pas être récupéré.
 
 ## Ce qui reste
 
@@ -41,6 +41,8 @@ Rien d'autre n'est conservé après la suppression, et le compte ne peut pas êt
 - **Ta voix de coach et ton cri de victoire** n'ont jamais quitté ton téléphone : ils disparaissent aussi avec l'app.
 - **Les signalements que tu as envoyés** restent pour la modération, sans lien avec ton compte (la copie de la
   discussion peut encore montrer ton nom de héros), et sont effacés au bout d'un an au plus.
+- **Les journaux techniques** de Supabase, notre hébergeur (adresse IP, date des connexions), restent jusqu'à la fin de
+  leur durée de conservation chez lui.
 
 ## Si tu repars de zéro
 

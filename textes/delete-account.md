@@ -25,13 +25,13 @@ Everything online, **for good**:
 
 - your email address and your account, with the Google name and photo kept in it if you signed in with Google;
 - your online save (including daily steps), workouts, records and hero profile (name, level, friend code, adventurer card);
-- your friends, blocks, the groups you created, your messages and your chats with your friends;
+- your friends, friend requests, blocks, the groups you created, your messages and your chats with your friends;
 - your place in the rankings and the raid;
-- your presence ("online"), your notification identifiers and your camera readings;
+- your presence ("online"), your sign-ins (date, IP address, device type), your notification identifiers and your camera readings;
 - the bugs and ideas you sent us from the game;
 - the reports made against you.
 
-Nothing else is kept after deletion, and the account cannot be recovered.
+The account cannot be recovered.
 
 ## What remains
 
@@ -41,6 +41,8 @@ Nothing else is kept after deletion, and the account cannot be recovered.
 - **Your coach voice and victory shout** never left your phone: they also disappear with the app.
 - **The reports you sent** remain for moderation, no longer linked to your account (the copy of the chat may still
   show your hero name), and are erased after one year at most.
+- **The technical logs** of Supabase, our hosting provider (IP address, sign-in dates), remain until the end of its
+  retention period.
 
 ## If you start over
 

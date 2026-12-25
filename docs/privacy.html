@@ -80,7 +80,7 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <header><img src="icon.png" alt=""><a href="index.html">FitAdventure</a><nav><a href="delete-account.html">Delete your account</a> · <a href="confidentialite.html" hreflang="fr" lang="fr">Français</a></nav></header>
 <main>
 <h1>FitAdventure Privacy Policy</h1>
-<p><em>Last updated: December 23, 2026</em></p>
+<p><em>Last updated: December 25, 2026</em></p>
 <p>FitAdventure is a fitness game: your real workouts make your hero stronger. This page explains which data the game uses, why, where it goes and how to erase it. In short: <strong>nothing the camera sees ever leaves your phone, and there are no ads, no audience measurement tools and no sale of data.</strong> On Android, the tool that detects your posture sends Google technical diagnostics, never images (section 6).</p>
 <h2 id="1-who-is-responsible-for-your-data">1. Who is responsible for your data</h2>
 <p>FitAdventure is developed by Florentin Lochon, an independent developer based in France. For any question or request about your data: <strong><a href="mailto:fit.adventure.app@gmail.com">fit.adventure.app@gmail.com</a></strong></p>
@@ -101,12 +101,13 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <div class="table"><table>
 <thead><tr><th>Data</th><th>What it is for</th></tr></thead>
 <tbody>
-<tr><td data-label="Data"><strong>Email address</strong> (or your Google account if you sign in with Google)</td><td data-label="What it is for">Signing in without a password and finding your game on another device.</td></tr>
+<tr><td data-label="Data"><strong>Email address</strong> (or your Google account if you sign in with Google)</td><td data-label="What it is for">Signing in without a password and finding your game on another device. New accounts are created with Google; the email link opens an account that already exists.</td></tr>
+<tr><td data-label="Data"><strong>Sign-ins</strong></td><td data-label="What it is for">For each signed-in device: the date, the IP address and the type of device or app. The sign-in service keeps them for the security of your account.</td></tr>
 <tr><td data-label="Data"><strong>Name and photo of your Google account</strong> (only if you sign in with Google or link your Google account)</td><td data-label="What it is for">Google passes on your name and the link to your profile photo when you sign in; they are kept with your account. The game does not use them and <strong>never</strong> shows them to other players.</td></tr>
 <tr><td data-label="Data"><strong>Game save</strong></td><td data-label="What it is for">Syncing your hero between your devices: appearance, muscles, items, achievements, settings, workout history and, if you allowed the game to read them, your daily steps for the last 14 days.</td></tr>
 <tr><td data-label="Data"><strong>Workouts</strong></td><td data-label="What it is for">Exercise, date, volume (reps, duration, weight) and proof of the workout: mode (declared, guided, verified by the camera or the pedometer), step count, average heart rate if it comes from Health Connect or Health. The server uses it to check that the workout is realistic and to compute rankings.</td></tr>
 <tr><td data-label="Data"><strong>Hero profile</strong></td><td data-label="What it is for">Hero name, level, friend code, and the adventurer card you choose to show (scene, motto, at most three feats).</td></tr>
-<tr><td data-label="Data"><strong>Friends, groups, chat</strong></td><td data-label="What it is for">Your friend requests, blocks, group workouts, and the messages you send (500 characters at most).</td></tr>
+<tr><td data-label="Data"><strong>Friends, groups, chat</strong></td><td data-label="What it is for">Your friend requests, blocks, group workouts, and the messages you send (500 characters at most). The record of the requests you send, even cancelled ones (to whom and when), is used to stop one player from harassing another; no player can read it.</td></tr>
 <tr><td data-label="Data"><strong>Reports</strong></td><td data-label="What it is for">If you report a message or a player: the reason, your optional details, the reported hero's name and, for a message, a copy of that message and the 10 before it in the chat. Only the game team reads them; the reported player doesn't know who reported them.</td></tr>
 <tr><td data-label="Data"><strong>Bugs and ideas</strong></td><td data-label="What it is for">If you write to us from "A bug, an idea?": your message, the part of the game it is about, your language and whether you accept a reply by email. For a bug only: the game version, your phone model and its system version, shown before you send. Only the game team reads them.</td></tr>
 <tr><td data-label="Data"><strong>Presence</strong></td><td data-label="What it is for">The last time you opened the game, visible to your friends and your group ("online").</td></tr>
@@ -124,18 +125,19 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <ul>
 <li><strong>Performance of the service</strong> you ask for: account, save, friends, groups, chat, rankings, notifications.</li>
 <li><strong>Consent</strong>: camera, microphone, health data, notifications. You can withdraw it at any time in your phone's settings.</li>
-<li><strong>Legitimate interest</strong>: game security (workout checks, message rate limit, blocking players), moderation (handling reports), improving the game (bugs and ideas you send us) and technical diagnostics from the posture detection tool (ML Kit, on Android).</li>
+<li><strong>Legitimate interest</strong>: game security (workout checks, limits on messages and friend requests, limit on new accounts, IP address of sign-ins, blocking players), moderation (handling reports), improving the game (bugs and ideas you send us) and technical diagnostics from the posture detection tool (ML Kit, on Android).</li>
 </ul>
 <h2 id="6-who-else-processes-your-data">6. Who else processes your data</h2>
 <p>The game only shares your data with the technical providers it needs to work:</p>
 <div class="table"><table>
 <thead><tr><th>Provider</th><th>Role</th></tr></thead>
 <tbody>
-<tr><td data-label="Provider"><strong>Supabase</strong></td><td data-label="Role">Hosting the server and database (European Union, in Ireland).</td></tr>
+<tr><td data-label="Provider"><strong>Supabase</strong></td><td data-label="Role">Hosting the server and database (European Union, in Ireland), signing in to accounts. Receives your IP address and keeps technical logs for security and troubleshooting.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Gmail)</td><td data-label="Role">Sending the sign-in and account deletion emails: your email address and the link.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Firebase Cloud Messaging)</td><td data-label="Role">Delivering notifications to your phone; a notification's preview (for example a friend's name and the start of their message) passes through this service.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (Sign in with Google)</td><td data-label="Role">Signing you in with your Google account, if you choose this option.</td></tr>
 <tr><td data-label="Provider"><strong>Google</strong> (ML Kit, on Android)</td><td data-label="Role">Detecting your posture in the camera image, directly on your phone. ML Kit sends Google, for its diagnostics and usage analytics: your phone's model and system version, the app's name and version, an identifier specific to this installation of the game, and technical measurements (processing time, size of the data processed, settings, errors). No image is sent, and the game does not give ML Kit your name, your email or your account.</td></tr>
+<tr><td data-label="Provider"><strong>Expo</strong> (notifications)</td><td data-label="Role">Passing notifications on to Firebase: your phone's notification identifier and the text shown (for example a friend's name and the start of their message).</td></tr>
 <tr><td data-label="Provider"><strong>Expo</strong> (EAS Update)</td><td data-label="Role">Downloading game updates; receives technical information (app version, device type, IP address).</td></tr>
 </tbody></table></div>
 <p>Some of these providers are based in the United States; transfers are covered by their contractual safeguards (European Commission standard contractual clauses or the EU–US Data Privacy Framework).</p>
@@ -143,9 +145,11 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
 <ul>
 <li>Your account data is kept <strong>as long as your account exists</strong>.</li>
 <li>Group chats are erased <strong>24 hours after the group workout ends</strong>.</li>
+<li>The record of the friend requests you send is used for <strong>30 days</strong>, then erased at the next cleanup.</li>
+<li>The text of a notification is erased from the game's server <strong>as soon as it is sent</strong>. If it could not be sent within 24 hours, it is no longer sent and is erased at the next cleanup.</li>
 <li>Reports are kept <strong>for one year at most</strong>, for moderation.</li>
 <li>The bugs and ideas you send are kept <strong>for one year at most</strong>, and erased with your account if you delete it.</li>
-<li>When you delete your account, <strong>everything is erased immediately</strong>: save, workouts, profile, friends, blocks, groups you created, messages, presence, notification identifiers, camera readings and reports made against you. Only the reports you sent remain until they are erased, no longer linked to your account (the copy of the chat may still show your hero name).</li>
+<li>When you delete your account, <strong>everything is erased immediately</strong>: save, workouts, profile, friends, friend requests, blocks, groups you created, messages, presence, sign-ins, notification identifiers, camera readings and reports made against you. Only two things remain: the reports you sent, until they are erased and no longer linked to your account (the copy of the chat may still show your hero name), and Supabase's technical logs, until the end of that provider's retention period.</li>
 <li>Data kept on your phone is erased when you uninstall the app. If your phone's Google backup is on, the copy kept in your Google account is managed in your phone's settings (part 2).</li>
 </ul>
 <h2 id="8-your-rights">8. Your rights</h2>

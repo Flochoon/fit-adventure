@@ -1,6 +1,6 @@
 # Politique de confidentialité de FitAdventure
 
-*Dernière mise à jour : 23 décembre 2026*
+*Dernière mise à jour : 25 décembre 2026*
 
 FitAdventure est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
 données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
@@ -36,12 +36,13 @@ n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Goo
 
 | Donnée | À quoi elle sert |
 |---|---|
-| **Adresse e-mail** (ou ton compte Google si tu te connectes avec Google) | Te connecter sans mot de passe et retrouver ta partie sur un autre appareil. |
+| **Adresse e-mail** (ou ton compte Google si tu te connectes avec Google) | Te connecter sans mot de passe et retrouver ta partie sur un autre appareil. Un nouveau compte se crée avec Google ; le lien par e-mail ouvre un compte qui existe déjà. |
+| **Connexions** | Pour chaque appareil connecté : la date, l'adresse IP et le type d'appareil ou d'app. Le service de connexion les garde pour la sécurité de ton compte. |
 | **Nom et photo de ton compte Google** (seulement si tu te connectes avec Google ou lies ton compte Google) | Google transmet ton nom et le lien vers ta photo de profil au moment de la connexion ; ils sont gardés avec ton compte. Le jeu ne s'en sert pas et ne les montre **jamais** aux autres joueurs. |
 | **Sauvegarde de la partie** | Synchroniser ton héros entre tes appareils : apparence, muscles, objets, succès, réglages, historique des séances et, si tu as autorisé leur lecture, tes pas par jour des 14 derniers jours. |
 | **Séances** | Exercice, date, volume (répétitions, durée, charge) et preuve de la séance : mode (déclarée, guidée, vérifiée par la caméra ou le podomètre), nombre de pas, fréquence cardiaque moyenne si elle vient de Health Connect ou Santé. Le serveur s'en sert pour vérifier que la séance est réaliste et calculer les classements. |
 | **Profil de héros** | Nom de héros, niveau, code ami, et la carte d'aventurier que tu choisis de montrer (décor, devise, trois exploits au plus). |
-| **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). |
+| **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). La trace des demandes que tu envoies, même annulées (à qui et quand), sert à empêcher un joueur d'en harceler un autre ; aucun joueur ne peut la lire. |
 | **Signalements** | Si tu signales un message ou un joueur : le motif, ton détail facultatif, le nom du héros signalé et, pour un message, une copie de ce message et des 10 précédents de la discussion. Seule l'équipe du jeu les lit ; le joueur signalé ne sait pas qui l'a signalé. |
 | **Bugs et idées** | Si tu nous écris depuis « Un bug, une idée ? » : ton message, l'endroit du jeu concerné, ta langue et si tu acceptes une réponse par e-mail. Pour un bug seulement : la version du jeu, le modèle de ton téléphone et la version de son système, affichés avant l'envoi. Seule l'équipe du jeu les lit. |
 | **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »). |
@@ -76,7 +77,8 @@ compris leurs exigences d'utilisation limitée.
 - **Exécution du service** que tu demandes : compte, sauvegarde, amis, groupes, discussion, classements, notifications.
 - **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les
   réglages du téléphone.
-- **Intérêt légitime** : sécurité du jeu (vérification des séances, limite d'envoi de messages, blocage de joueurs),
+- **Intérêt légitime** : sécurité du jeu (vérification des séances, limites d'envoi de messages et de demandes d'amis,
+  limite de création de comptes, adresse IP des connexions, blocage de joueurs),
   modération (traitement des signalements), amélioration du jeu (bugs et idées que tu nous envoies) et
   diagnostics techniques de l'outil de détection de posture (ML Kit, sur Android).
 
@@ -86,11 +88,12 @@ Le jeu ne partage tes données qu'avec les prestataires techniques nécessaires 
 
 | Prestataire | Rôle |
 |---|---|
-| **Supabase** | Hébergement du serveur et de la base de données (Union européenne, en Irlande). |
+| **Supabase** | Hébergement du serveur et de la base de données (Union européenne, en Irlande), connexion aux comptes. Reçoit ton adresse IP et tient des journaux techniques pour la sécurité et le dépannage. |
 | **Google** (Gmail) | Envoyer les e-mails de connexion et de suppression de compte : ton adresse e-mail et le lien. |
 | **Google** (Firebase Cloud Messaging) | Acheminer les notifications vers ton téléphone ; l'aperçu d'une notification (par exemple le nom d'un ami et le début de son message) transite par ce service. |
 | **Google** (connexion avec Google) | Te connecter avec ton compte Google, si tu choisis cette option. |
 | **Google** (ML Kit, sur Android) | Repérer ta posture sur l'image de la caméra, directement sur ton téléphone. ML Kit envoie à Google, pour ses diagnostics et ses statistiques d'utilisation : le modèle de ton téléphone et la version de son système, le nom et la version de l'app, un identifiant propre à l'installation du jeu, et des mesures techniques (temps de calcul, taille des données traitées, réglages, erreurs). Aucune image n'est envoyée, et le jeu ne transmet à ML Kit ni ton nom, ni ton e-mail, ni ton compte. |
+| **Expo** (notifications) | Transmettre les notifications à Firebase : l'identifiant de notification de ton téléphone et le texte affiché (par exemple le nom d'un ami et le début de son message). |
 | **Expo** (EAS Update) | Télécharger les mises à jour du jeu ; reçoit des informations techniques (version de l'app, type d'appareil, adresse IP). |
 
 Certains de ces prestataires sont établis aux États-Unis ; les transferts sont encadrés par leurs garanties
@@ -100,12 +103,16 @@ contractuelles (clauses contractuelles types de la Commission européenne ou cad
 
 - Tes données de compte sont gardées **tant que ton compte existe**.
 - Les discussions de groupe sont effacées **24 heures après la fin de la séance de groupe**.
+- La trace des demandes d'amis que tu envoies sert pendant **30 jours**, puis elle est effacée au nettoyage suivant.
+- Le texte d'une notification est effacé du serveur du jeu **dès son envoi**. S'il n'a pas pu partir en 24 heures, il
+  n'est plus envoyé et il est effacé au nettoyage suivant.
 - Les signalements sont gardés **un an au plus**, le temps de la modération.
 - Les bugs et idées que tu envoies sont gardés **un an au plus**, et effacés avec ton compte si tu le supprimes.
-- Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, blocages,
-  groupes créés, messages, présence, identifiants de notification, relevés de la caméra et signalements faits contre
-  toi. Seuls les signalements que tu as envoyés restent jusqu'à leur effacement, sans lien avec ton compte (la copie
-  de la discussion peut encore montrer ton nom de héros).
+- Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, demandes
+  d'amis, blocages, groupes créés, messages, présence, connexions, identifiants de notification, relevés de la caméra et
+  signalements faits contre toi. Il reste seulement les signalements que tu as envoyés, jusqu'à leur
+  effacement et sans lien avec ton compte (la copie de la discussion peut encore montrer ton nom de héros), et les
+  journaux techniques de Supabase, jusqu'à la fin de leur durée de conservation chez ce prestataire.
 - Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app. Si la sauvegarde Google de ton
   téléphone est activée, la copie gardée dans ton compte Google se gère dans les réglages de ton téléphone (partie 2).
 
