@@ -1,6 +1,6 @@
-# Delete your FitAdventure account
+# Delete your Sol Fragments account
 
-FitAdventure, developed by Florentin Lochon. You can delete your account at any time, with or without the game. Everything
+Sol Fragments (formerly FitAdventure), developed by Florentin Lochon. You can delete your account at any time, with or without the game. Everything
 online is erased right away, for good.
 
 ## With the game

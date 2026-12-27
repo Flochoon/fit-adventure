@@ -1,16 +1,16 @@
-# FitAdventure Privacy Policy
+# Sol Fragments Privacy Policy
 
-*Last updated: December 25, 2026*
+*Last updated: December 27, 2026*
 
-FitAdventure is a fitness game: your real workouts make your hero stronger. This page explains which data the game
+Sol Fragments is a fitness game: your real workouts make your hero stronger. This page explains which data the game
 uses, why, where it goes and how to erase it. In short: **nothing the camera sees ever leaves your phone, and there are
 no ads, no audience measurement tools and no sale of data.** On Android, the tool that detects your posture sends Google
 technical diagnostics, never images (section 6).
 
 ## 1. Who is responsible for your data
 
-FitAdventure is developed by Florentin Lochon, an independent developer based in France.
-For any question or request about your data: **fit.adventure.app@gmail.com**
+Sol Fragments (formerly FitAdventure) is developed by Florentin Lochon, an independent developer based in France.
+For any question or request about your data: **contact@solfragments.com**
 
 ## 2. Playing without an account
 
@@ -18,7 +18,7 @@ An account is optional. Without one, your game (hero, workouts, progress, settin
 nothing is sent to the game's server. Uninstalling the app erases it from your phone.
 
 **Your phone's Google backup (Android)**: if you turned it on, Android may keep a copy of the app's data in your own
-Google account, with or without a FitAdventure account. This copy does not go through the game's server and we cannot
+Google account, with or without a Sol Fragments account. This copy does not go through the game's server and we cannot
 access it. You can turn it off or erase it in your phone's Google settings.
 
 ## 3. What the game uses, and why
@@ -118,7 +118,7 @@ Some of these providers are based in the United States; transfers are covered by
 ## 8. Your rights
 
 At any time, you can access your data, correct it, erase it, receive a copy of it, object to or restrict its use, and
-withdraw your consent. Write to **fit.adventure.app@gmail.com** from the address linked to your account; you will get
+withdraw your consent. Write to **contact@solfragments.com** from the address linked to your account; you will get
 an answer within one month at most.
 
 **Delete your account**: in the app, *Settings → your account → Delete my account*. Without the app:
@@ -132,7 +132,7 @@ the **CNIL** (www.cnil.fr), or with the authority of your country.
 
 ## 9. Minimum age
 
-FitAdventure is meant for people **13 and over**. In France, users aged 13 to 15 need a parent's consent to create an
+Sol Fragments is meant for people **13 and over**. In France, users aged 13 to 15 need a parent's consent to create an
 account. If you think a younger child has created an account, write to us: it will be deleted.
 
 ## 10. Security

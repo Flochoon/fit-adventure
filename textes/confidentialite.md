@@ -1,16 +1,16 @@
-# Politique de confidentialité de FitAdventure
+# Politique de confidentialité de Sol Fragments
 
-*Dernière mise à jour : 25 décembre 2026*
+*Dernière mise à jour : 27 décembre 2026*
 
-FitAdventure est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
+Sol Fragments est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
 données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
 ton téléphone, il n'y a ni publicité, ni outil de mesure d'audience, ni revente de données.** Sur
 Android, l'outil qui repère ta posture envoie à Google des diagnostics techniques, jamais d'image (partie 6).
 
 ## 1. Qui est responsable de tes données
 
-FitAdventure est développé par Florentin Lochon, développeur indépendant, en France.
-Pour toute question ou demande sur tes données : **fit.adventure.app@gmail.com**
+Sol Fragments (anciennement FitAdventure) est développé par Florentin Lochon, développeur indépendant, en France.
+Pour toute question ou demande sur tes données : **contact@solfragments.com**
 
 ## 2. Jouer sans compte
 
@@ -18,7 +18,7 @@ Le compte est facultatif. Sans compte, ta partie (héros, séances, progression,
 téléphone** et rien n'est envoyé au serveur du jeu. Désinstaller l'app l'efface de ton téléphone.
 
 **Sauvegarde Google de ton téléphone (Android)** : si tu l'as activée, Android peut garder une copie des données de l'app
-dans ton propre compte Google, avec ou sans compte FitAdventure. Cette copie ne passe pas par le serveur du jeu et nous
+dans ton propre compte Google, avec ou sans compte Sol Fragments. Cette copie ne passe pas par le serveur du jeu et nous
 n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Google de ton téléphone.
 
 ## 3. Ce que le jeu utilise, et pourquoi
@@ -119,7 +119,7 @@ contractuelles (clauses contractuelles types de la Commission européenne ou cad
 ## 8. Tes droits
 
 Tu peux à tout moment accéder à tes données, les corriger, les effacer, en recevoir une copie, t'opposer à leur
-utilisation ou en limiter l'usage, et retirer ton consentement. Écris à **fit.adventure.app@gmail.com** depuis
+utilisation ou en limiter l'usage, et retirer ton consentement. Écris à **contact@solfragments.com** depuis
 l'adresse liée à ton compte ; tu reçois une réponse sous un mois au plus.
 
 **Supprimer ton compte** : dans l'app, *Paramètres → ton compte → Supprimer mon compte*. Sans l'app :
@@ -133,7 +133,7 @@ Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une récla
 
 ## 9. Âge minimum
 
-FitAdventure s'adresse aux personnes de **13 ans et plus**. Entre 13 et 15 ans, la création d'un compte demande
+Sol Fragments s'adresse aux personnes de **13 ans et plus**. Entre 13 et 15 ans, la création d'un compte demande
 l'accord d'un parent. Si tu penses qu'un enfant plus jeune a créé un compte, écris-nous : il sera supprimé.
 
 ## 10. Sécurité

@@ -1,4 +1,4 @@
-// Site public de FitAdventure (GitHub Pages, dossier docs/) : politique de confidentialité et suppression de compte,
+// Site public de Sol Fragments (GitHub Pages, dossier docs/) : politique de confidentialité et suppression de compte,
 // en français et en anglais, construites depuis textes/*.md. HTML statique, polices du jeu hébergées sur place. Un seul
 // script (compte.js), sur les deux pages de suppression, qui ne parle qu'au serveur du jeu. Lancer : node build.mjs
 import fs from 'node:fs';
@@ -139,7 +139,7 @@ footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--di
   td:not(:first-child)::before { content: attr(data-label) " : "; color: var(--dim); } }
 `;
 
-const CONTACT = 'fit.adventure.app@gmail.com';
+const CONTACT = 'contact@solfragments.com';
 const pages = [
   { md: 'confidentialite.md', file: 'confidentialite.html', lang: 'fr', twin: 'privacy.html', other: 'suppression-compte.html', otherLabel: 'Supprimer son compte' },
   { md: 'suppression-compte.md', file: 'suppression-compte.html', lang: 'fr', twin: 'delete-account.html', other: 'confidentialite.html', otherLabel: 'Confidentialité' },
@@ -164,10 +164,10 @@ const shell = ({ lang, title, nav, body, account = false }) => `<!DOCTYPE html>
 <style>${css}</style>
 </head>
 <body>
-<header><img src="icon.png" alt=""><a href="index.html">FitAdventure</a><nav>${nav}</nav></header>
+<header><img src="icon.png" alt=""><a href="index.html">Sol Fragments</a><nav>${nav}</nav></header>
 <main>
 ${account ? `<div id="page">\n${body}</div>\n<div id="etape" hidden></div>\n` : body}</main>
-<footer>FitAdventure · <a href="mailto:${CONTACT}">${CONTACT}</a></footer>
+<footer>Sol Fragments · <a href="mailto:${CONTACT}">${CONTACT}</a></footer>
 ${account ? '<script src="compte.js"></script>\n' : ''}</body>
 </html>
 `;
@@ -184,9 +184,9 @@ fs.writeFileSync(
   path.join(out, 'index.html'),
   shell({
     lang: 'fr',
-    title: 'FitAdventure',
+    title: 'Sol Fragments',
     nav: '',
-    body: `<h1>FitAdventure</h1>
+    body: `<h1>Sol Fragments</h1>
 <p>Le jeu de fitness où tes vraies séances de sport font progresser ton héros.</p>
 <ul>
 <li><a href="confidentialite.html">Politique de confidentialité</a></li>

@@ -1,6 +1,6 @@
-# Supprimer ton compte FitAdventure
+# Supprimer ton compte Sol Fragments
 
-FitAdventure, développé par Florentin Lochon. Tu peux supprimer ton compte à tout moment, avec ou sans le jeu. Tout ce qui
+Sol Fragments (anciennement FitAdventure), développé par Florentin Lochon. Tu peux supprimer ton compte à tout moment, avec ou sans le jeu. Tout ce qui
 est en ligne est effacé tout de suite, et pour toujours.
 
 ## Avec le jeu
