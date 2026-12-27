@@ -164,7 +164,7 @@ const shell = ({ lang, title, nav, body, account = false }) => `<!DOCTYPE html>
 <style>${css}</style>
 </head>
 <body>
-<header><img src="icon.png" alt=""><a href="index.html">Sol Fragments</a><nav>${nav}</nav></header>
+<header><img src="icon.png" alt=""><a href="${lang === 'fr' ? 'index.html' : 'en.html'}">Sol Fragments</a><nav>${nav}</nav></header>
 <main>
 ${account ? `<div id="page">\n${body}</div>\n<div id="etape" hidden></div>\n` : body}</main>
 <footer>Sol Fragments · <a href="mailto:${CONTACT}">${CONTACT}</a></footer>
@@ -180,27 +180,7 @@ for (const p of pages) {
   fs.writeFileSync(path.join(out, p.file), shell({ lang: p.lang, title, nav, body: html, account: html.includes('id="demande"') }));
 }
 
-fs.writeFileSync(
-  path.join(out, 'index.html'),
-  shell({
-    lang: 'fr',
-    title: 'Sol Fragments',
-    nav: '',
-    body: `<h1>Sol Fragments</h1>
-<p>Le jeu de fitness où tes vraies séances de sport font progresser ton héros.</p>
-<ul>
-<li><a href="confidentialite.html">Politique de confidentialité</a></li>
-<li><a href="suppression-compte.html">Supprimer ton compte</a></li>
-</ul>
-<h2 lang="en">In English</h2>
-<p lang="en">The fitness game where your real workouts make your hero stronger.</p>
-<ul lang="en">
-<li><a href="privacy.html">Privacy policy</a></li>
-<li><a href="delete-account.html">Delete your account</a></li>
-</ul>
-`,
-  }),
-);
+// L'accueil (index.html, en.html) est fait par accueil.mjs.
 fs.copyFileSync(path.join(root, 'compte.js'), path.join(out, 'compte.js'));
 fs.writeFileSync(path.join(out, '.nojekyll'), '');
 console.log('site construit :', fs.readdirSync(out).join(', '));

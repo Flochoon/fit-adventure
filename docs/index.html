@@ -3,95 +3,144 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sol Fragments</title>
+<title>Sol Fragments, le jeu où ton sport forge ton héros</title>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="description" content="Sol Fragments est un jeu de rôle et de fitness pour Android : tes vraies séances de sport renforcent ton héros, qui affronte les boss des Terres maudites.">
+<meta name="theme-color" content="#0C2023">
+<link rel="canonical" href="https://solfragments.com/">
+<link rel="alternate" hreflang="fr" href="https://solfragments.com/">
+<link rel="alternate" hreflang="en" href="https://solfragments.com/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sol Fragments">
+<meta property="og:title" content="Sol Fragments, le jeu où ton sport forge ton héros">
+<meta property="og:description" content="Sol Fragments est un jeu de rôle et de fitness pour Android : tes vraies séances de sport renforcent ton héros, qui affronte les boss des Terres maudites.">
+<meta property="og:url" content="https://solfragments.com/">
+<meta property="og:image" content="https://solfragments.com/img/partage-fr.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <style>
 @font-face { font-family: Forum; src: url(fonts/forum.ttf); font-display: swap; }
 @font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans.ttf); font-display: swap; }
-@font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-bold.ttf); font-weight: 700; font-display: swap; }
-@font-face { font-family: Alegreya Sans; src: url(fonts/alegreya-sans-italic.ttf); font-style: italic; font-display: swap; }
-:root { --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --ember: #FFB184; --gold-dim: #8C7444; --seam: #3A4A40; }
-* { box-sizing: border-box; }
-html { background: var(--night); }
-body { margin: 0; min-height: 100vh; color: var(--ink); font: 18px/1.6 'Alegreya Sans', system-ui, sans-serif;
-  background: linear-gradient(180deg, var(--night) 0%, #0F1C1D 55%, #1C1812 100%); }
-header { display: flex; align-items: center; gap: 14px; max-width: 760px; margin: 0 auto; padding: 28px 22px 0; }
-header img { width: 48px; height: 48px; border-radius: 12px; }
-header a { color: var(--gold); font: 26px Forum, serif; letter-spacing: .02em; text-decoration: none; }
-nav { margin-left: auto; font-size: 15px; text-align: right; }
-nav a { color: var(--dim); font: inherit; letter-spacing: 0; }
-main { max-width: 760px; margin: 0 auto; padding: 8px 22px 64px; }
-h1, h2, h3 { font-family: Forum, serif; font-weight: 400; color: var(--gold); line-height: 1.2; }
-h1 { font-size: 40px; margin: 28px 0 8px; }
-h2 { font-size: 27px; margin: 44px 0 10px; padding-top: 22px; border-top: 1px solid var(--seam); }
-h3 { font-size: 21px; margin: 28px 0 8px; color: var(--ink); }
-p, li { color: var(--ink); }
-em { color: var(--dim); }
-strong { color: #FFF8EA; }
-a { color: var(--gold); text-underline-offset: 3px; }
-ol, ul { padding-left: 24px; }
-li { margin: 6px 0; }
-li::marker { color: var(--gold-dim); }
-.table { overflow-x: auto; margin: 14px 0; border: 1px solid var(--gold-dim); border-radius: 10px; }
-table { border-collapse: collapse; width: 100%; font-size: 16px; }
-th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--seam); }
-th { font-weight: 700; color: var(--gold); background: rgba(216,180,106,.07); }
-tr:last-child td { border-bottom: 0; }
-td:first-child { width: 32%; }
-[hidden] { display: none !important; }
-:focus-visible { outline: 2px solid var(--crystal); outline-offset: 3px; }
-h1:focus { outline: none; }
-#demande, #etape { max-width: 460px; }
-#demande label { display: block; color: var(--dim); font-size: 16px; }
-#demande input { width: 100%; height: 50px; margin: 4px 0 14px; padding: 0 14px; border: 1px solid var(--gold-dim); border-radius: 2px;
-  background: #0A1B1E; color: var(--ink); font: inherit; }
-#demande input::placeholder { color: var(--dim); opacity: 1; }
-.bouton { display: block; width: 100%; min-height: 54px; margin: 0 0 14px; padding: 8px 24px; border: 0; cursor: pointer; font: 21px/1.2 Forum, serif;
-  clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 14px 100%, 0 50%); }
-.bouton:focus-visible { outline-color: currentColor; outline-offset: -6px; }
-.principal { background: var(--crystal); color: var(--night); }
-.danger { background: var(--ember); color: #3A2119; }
-.calme { background: #24464A; color: var(--ink); }
-.bouton:disabled { background: #22343A; color: var(--dim); cursor: default; }
-.lien { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.note { color: var(--dim); }
-.erreur { margin: 0 0 14px; color: var(--ember); }
-.erreur:empty { display: none; }
-fieldset { margin: 0; padding: 0; border: 0; }
-legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.choix, .accord { display: flex; gap: 12px; cursor: pointer; }
-.choix { margin: 0 0 12px; padding: 14px; border: 1px solid var(--seam); background: #0F2629; line-height: 1.35; }
-.choix:has(input:checked) { border-color: var(--ember); background: #3A2119; }
-.choix:has(input:focus-visible) { outline: 2px solid var(--crystal); outline-offset: 2px; }
-.choix strong, .choix span span { display: block; }
-.choix input, .accord input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--ember); }
-.accord { align-items: center; min-height: 48px; margin: 4px 0 14px; line-height: 1.35; }
-footer { max-width: 760px; margin: 0 auto; padding: 0 22px 40px; color: var(--dim); font-size: 14px; }
-@media (max-width: 560px) { body { font-size: 17px; } h1 { font-size: 32px; } nav { font-size: 14px; text-align: right; }
-  table, tbody, tr, td { display: block; width: auto; } thead { display: none; }
-  tr { padding: 12px 14px; border-bottom: 1px solid var(--seam); } tr:last-child { border-bottom: 0; }
-  td { padding: 2px 0; border: 0; } td:first-child { width: auto; font-weight: 700; color: var(--gold); font-size: 17px; }
-  td:not(:first-child)::before { content: attr(data-label) " : "; color: var(--dim); } }
+:root { color-scheme: dark; --night: #0C2023; --ink: #F2EBDD; --dim: #B7C0B4; --gold: #D8B46A; --crystal: #A9E4EA; --bord: max(20px, calc((100vw - 1120px) / 2)); }
+* { box-sizing: border-box; min-width: 0; }
+html { background: var(--night); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { position: relative; margin: 0; color: var(--ink); font: 20px/1.5 'Alegreya Sans', system-ui, sans-serif; overflow-x: clip; }
+h1, h2, h3 { margin: 0; font-family: Forum, Georgia, serif; font-weight: 400; text-wrap: balance; }
+h1 { font-size: clamp(40px, min(11.8vw, 30px + 4.4vw), 86px); line-height: 1; }
+h2 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.06; }
+h3 { font-size: 27px; line-height: 1.2; color: var(--gold); }
+p { margin: 18px 0 0; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--crystal); outline-offset: 4px; }
+.passer { position: absolute; z-index: 5; left: 20px; top: -80px; padding: 12px 18px; background: var(--crystal); color: var(--night); }
+.passer:focus { top: 14px; }
+header { position: absolute; z-index: 3; inset: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 20px var(--bord); }
+.marque { display: flex; align-items: center; gap: 12px; margin-right: auto; color: var(--gold); font: 26px/1 Forum, Georgia, serif; text-decoration: none; white-space: nowrap; }
+.marque img { flex: none; width: 44px; height: 44px; border-radius: 11px; }
+header > a:not(.marque) { padding: 10px 0; font-size: 18px; white-space: nowrap; }
+header > .ancre { display: none; }
+.haut { --s: 560px; --cy: 330px; position: relative; overflow: hidden; background: linear-gradient(180deg, #0A1B1E, #12393F 62%, var(--night)); }
+.soleil, .heros { position: absolute; left: 50%; transform: translateX(-50%); }
+.soleil { width: var(--s); height: var(--s); top: calc(var(--cy) - var(--s) / 2); }
+.heros { width: calc(var(--s) * .41); max-width: none; top: calc(var(--cy) - var(--s) * .43); }
+.haut::after { content: ''; position: absolute; inset: 372px 0 0; background: linear-gradient(180deg, transparent, var(--night) 170px); }
+.accroche { position: relative; z-index: 2; max-width: 600px; margin: 0 auto; padding: 506px 20px 56px; }
+.accroche p { color: var(--ink); }
+.accroche .note { color: var(--dim); font-size: 18px; }
+.bouton { display: flex; align-items: center; justify-content: center; min-height: 58px; padding: 8px 38px; background: var(--crystal); color: var(--night); font: 23px/1.2 Forum, Georgia, serif; text-decoration: none; clip-path: polygon(15px 0, calc(100% - 15px) 0, 100% 50%, calc(100% - 15px) 100%, 15px 100%, 0 50%); }
+.bouton:hover { background: #C9F1F5; }
+.bouton:focus-visible { outline: 3px solid var(--night); outline-offset: -8px; }
+.accroche .bouton { margin-top: 26px; }
+.tel { width: 300px; border-radius: 25px 25px 0 0; }
+.combat { display: flex; flex-direction: column; gap: 36px; padding: 60px var(--bord) 0; background: #2B1812; }
+.combat p + p { color: #D9BBA6; }
+.cadre { display: flex; justify-content: center; align-items: flex-start; height: 606px; overflow: hidden; }
+.duo section { padding: 60px 20px 0; background: #17474C; }
+.duo section + section { background: #0F3035; }
+.duo .cadre { height: 460px; margin-top: 36px; }
+.donnees { padding: 60px var(--bord); }
+.donnees > div { display: grid; gap: 26px; margin: 30px 0; }
+.donnees div p { margin-top: 8px; font-size: 19px; }
+.donnees > p a { color: var(--crystal); }
+.appel { display: flex; flex-direction: column; gap: 28px; padding: 52px var(--bord); background: var(--gold); color: #1B2A24; }
+.appel p { margin-top: 10px; }
+.appel .bouton { background: var(--night); color: var(--ink); }
+.appel .bouton:hover { background: #17393E; }
+.appel .bouton:focus-visible { outline-color: var(--crystal); }
+footer { display: flex; flex-direction: column; gap: 6px; padding: 32px var(--bord) 44px; background: #081719; font-size: 17px; }
+footer span { color: var(--dim); }
+footer a { padding: 8px 0; }
+@media (min-width: 760px) {
+  .duo { display: grid; grid-template-columns: 1fr 1fr; }
+  .duo section { display: flex; flex-direction: column; padding: 76px 40px 0; }
+  .duo section:first-child { padding-left: var(--bord); } .duo section:last-child { padding-right: var(--bord); }
+  .duo .cadre { height: 520px; margin-top: auto; padding-top: 44px; }
+  .combat { flex-direction: row; align-items: center; gap: clamp(40px, 8vw, 110px); padding-top: 76px; }
+  .combat .cadre { order: -1; flex: none; height: 640px; }
+  .combat > div:first-child { max-width: 520px; padding-bottom: 76px; }
+  .donnees { padding-block: 92px; }
+  .donnees > div { grid-template-columns: repeat(3, 1fr); gap: 56px; margin: 44px 0 38px; }
+  .appel { flex-direction: row; align-items: center; justify-content: space-between; padding-block: 64px; }
+  .appel .bouton { flex: none; }
+  header > .ancre { display: block; }
+  footer { flex-flow: row wrap; align-items: center; gap: 6px 36px; } footer span { flex: 1 0 100%; }
+}
+@media (min-width: 1100px) {
+  .haut { --s: clamp(780px, 78vw, 1000px); --cy: 460px; height: 800px; background: linear-gradient(100deg, #0A1B1E, #12393F 78%, #17484C); }
+  .soleil, .heros { left: calc(100vw - var(--bord) + 80px - var(--s) * .36); }
+  .heros { width: calc(var(--s) * .388); top: calc(var(--cy) - var(--s) * .356); }
+  .haut::after { inset: auto 0 0; height: 150px; background: linear-gradient(180deg, transparent, var(--night)); }
+  .accroche { max-width: none; margin: 0; padding: 216px var(--bord) 0; }
+  .accroche h1 { max-width: 5.2em; text-wrap: wrap; } :lang(en) .accroche h1 { max-width: 6.2em; } .accroche p { max-width: min(460px, 36vw); }
+  .accroche .bouton { width: max-content; }
+  .tel { width: 340px; border-radius: 28px 28px 0 0; }
+  .combat .cadre { height: 704px; margin-left: 70px; }
+  footer span { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-<header><img src="icon.png" alt=""><a href="index.html">Sol Fragments</a><nav></nav></header>
+<a class="passer" href="#contenu">Aller au contenu</a>
+<header><a class="marque" href="index.html"><img src="img/logo.webp" width="96" height="96" alt="">Sol Fragments</a><a class="ancre" href="#jeu">Le jeu</a><a href="en.html" hreflang="en" lang="en">English</a></header>
 <main>
-<h1>Sol Fragments</h1>
-<p>Le jeu de fitness où tes vraies séances de sport font progresser ton héros.</p>
-<ul>
-<li><a href="confidentialite.html">Politique de confidentialité</a></li>
-<li><a href="suppression-compte.html">Supprimer ton compte</a></li>
-</ul>
-<h2 lang="en">In English</h2>
-<p lang="en">The fitness game where your real workouts make your hero stronger.</p>
-<ul lang="en">
-<li><a href="privacy.html">Privacy policy</a></li>
-<li><a href="delete-account.html">Delete your account</a></li>
-</ul>
+<div class="haut">
+<svg class="soleil" viewBox="-256 -256 512 512" aria-hidden="true"><defs><radialGradient id="halo"><stop offset="0" stop-color="#F6D58A" stop-opacity=".62"/><stop offset=".5" stop-color="#D8953F" stop-opacity=".26"/><stop offset="1" stop-color="#D8953F" stop-opacity="0"/></radialGradient><radialGradient id="disque"><stop offset="0" stop-color="#5FA3A8"/><stop offset=".62" stop-color="#1F5359"/><stop offset="1" stop-color="#0E2A2E"/></radialGradient><linearGradient id="anneau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE6B2"/><stop offset=".5" stop-color="#D8B46A"/><stop offset="1" stop-color="#8A6430"/></linearGradient></defs><circle r="256" fill="url(#halo)"/><g transform="rotate(0)"><path d="M0-250L-21-112H0Z" fill="#EBCB87"/><path d="M0-250L21-112H0Z" fill="#A87B36"/></g><g transform="rotate(22.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(45)"><path d="M0-196L-17-112H0Z" fill="#EBCB87"/><path d="M0-196L17-112H0Z" fill="#A87B36"/></g><g transform="rotate(67.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(90)"><path d="M0-250L-21-112H0Z" fill="#EBCB87"/><path d="M0-250L21-112H0Z" fill="#A87B36"/></g><g transform="rotate(112.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(135)"><path d="M0-196L-17-112H0Z" fill="#EBCB87"/><path d="M0-196L17-112H0Z" fill="#A87B36"/></g><g transform="rotate(157.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(180)"><path d="M0-250L-21-112H0Z" fill="#EBCB87"/><path d="M0-250L21-112H0Z" fill="#A87B36"/></g><g transform="rotate(202.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(225)"><path d="M0-196L-17-112H0Z" fill="#EBCB87"/><path d="M0-196L17-112H0Z" fill="#A87B36"/></g><g transform="rotate(247.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(270)"><path d="M0-250L-21-112H0Z" fill="#EBCB87"/><path d="M0-250L21-112H0Z" fill="#A87B36"/></g><g transform="rotate(292.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><g transform="rotate(315)"><path d="M0-196L-17-112H0Z" fill="#EBCB87"/><path d="M0-196L17-112H0Z" fill="#A87B36"/></g><g transform="rotate(337.5)"><path d="M0-158L-10-112H0Z" fill="#EBCB87"/><path d="M0-158L10-112H0Z" fill="#A87B36"/></g><circle r="118" fill="url(#disque)" stroke="url(#anneau)" stroke-width="15"/></svg>
+<img class="heros" src="img/heros.webp" width="512" height="1144" fetchpriority="high" alt="Le héros du jeu, un gladiateur aux poings levés">
+<div class="accroche" id="contenu">
+<h1>Ton sport forge ton héros</h1>
+<p>Fais ta séance, à la salle ou chez toi. Ton héros gagne en force et part affronter les boss des Terres maudites.</p>
+<a class="bouton" href="https://discord.gg/NkTbEMuzjz" rel="noopener">Rejoindre le Discord</a>
+<p class="note">Le jeu est en test sur Android. Il arrive bientôt sur Google Play.</p>
+</div>
+</div>
+<section class="combat" id="jeu">
+<div><h2>Bouge pour te battre</h2><p>Pose ton téléphone et fais tes squats ou tes pompes. La caméra compte, et chaque répétition frappe le boss.</p><p>Tu préfères la fonte, la course ou le vélo ? Note ta séance : elle renforce ton héros aussi.</p></div>
+<div class="cadre"><img class="tel" src="img/combat-fr.webp" width="620" height="1305" loading="lazy" alt="Écran de combat : le squat du joueur, vu par la caméra, frappe le Seigneur de lave"></div>
+</section>
+<div class="duo">
+<section><h2>Quatorze boss t’attendent</h2><p>Ton entraînement les réveille, un par un.</p><div class="cadre"><img class="tel" src="img/campagne-fr.webp" width="620" height="1305" loading="lazy" alt="Carte de la campagne : le chemin des Terres maudites, d’un boss à l’autre"></div></section>
+<section><h2>Habille ton héros</h2><p>Des tenues et des auras, avec l’or gagné dans le jeu.</p><div class="cadre"><img class="tel" src="img/boutique-fr.webp" width="620" height="1305" loading="lazy" alt="Boutique : le héros essaie la tenue Veilleur du cristal"></div></section>
+</div>
+<section class="donnees" id="donnees">
+<h2>Tes données restent les tiennes</h2>
+<div>
+<section><h3>La caméra</h3><p>L’image est analysée sur ton téléphone. Elle n’est ni envoyée, ni enregistrée.</p></section>
+<section><h3>Le compte</h3><p>Il est facultatif, avec Google ou par e-mail. Il sert à retrouver ta partie sur un autre téléphone et à jouer avec tes amis.</p></section>
+<section><h3>La publicité</h3><p>Il n’y en a pas, et tes données ne sont pas vendues.</p></section>
+</div>
+<p><a href="confidentialite.html">Lire la politique de confidentialité</a></p>
+</section>
+<section class="appel">
+<div><h2>Joue avec nous dès le test</h2><p>Les nouveautés s’annoncent sur le Discord.</p></div>
+<a class="bouton" href="https://discord.gg/NkTbEMuzjz" rel="noopener">Rejoindre le Discord</a>
+</section>
 </main>
-<footer>Sol Fragments · <a href="mailto:contact@solfragments.com">contact@solfragments.com</a></footer>
+<footer aria-label="Liens légaux"><span>Sol Fragments, un jeu de Florentin Lochon</span><a href="confidentialite.html">Confidentialité</a><a href="suppression-compte.html">Supprimer ton compte</a><a href="mailto:contact@solfragments.com">contact@solfragments.com</a></footer>
 </body>
 </html>
