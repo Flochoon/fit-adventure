@@ -1,6 +1,6 @@
 # Politique de confidentialité de Sol Fragments
 
-*Dernière mise à jour : 27 décembre 2026*
+*Dernière mise à jour : 29 décembre 2026*
 
 Sol Fragments est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
 données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
@@ -45,7 +45,7 @@ n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Goo
 | **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). La trace des demandes que tu envoies, même annulées (à qui et quand), sert à empêcher un joueur d'en harceler un autre ; aucun joueur ne peut la lire. |
 | **Signalements** | Si tu signales un message ou un joueur : le motif, ton détail facultatif, le nom du héros signalé et, pour un message, une copie de ce message et des 10 précédents de la discussion. Seule l'équipe du jeu les lit ; le joueur signalé ne sait pas qui l'a signalé. |
 | **Bugs et idées** | Si tu nous écris depuis « Un bug, une idée ? » : ton message, l'endroit du jeu concerné, ta langue et si tu acceptes une réponse par e-mail. Pour un bug seulement : la version du jeu, le modèle de ton téléphone et la version de son système, affichés avant l'envoi. Seule l'équipe du jeu les lit. |
-| **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »). |
+| **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »), et si une séance est en cours, visible de tes amis seulement (« en séance »). C'est un oui ou un non : jamais l'exercice, ni le programme, ni l'heure de début. Aucun historique n'est gardé. |
 | **Notifications** | L'identifiant de notification de ton téléphone, ta langue, et si tu acceptes les notifications sociales, pour te prévenir d'une invitation, d'une demande d'ami ou d'un message. |
 | **Relevés de la caméra** (seulement si tu actives le mode réglage de la caméra) | Les angles de tes articulations pendant une série, **sans aucune image**, pour améliorer le comptage des répétitions. |
 
@@ -53,7 +53,7 @@ n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Goo
 
 Les autres joueurs connectés voient seulement : ton **nom de héros**, ton **niveau**, ton **code ami**, l'apparence et
 l'équipement de ton héros, tes succès et ta carte d'aventurier, ainsi que ta place dans les classements et le raid.
-Tes amis voient aussi quand tu étais en ligne, et les messages que tu leur envoies. **Ton adresse e-mail, ton nom
+Tes amis voient aussi quand tu étais en ligne, si tu es en séance, et les messages que tu leur envoies. **Ton adresse e-mail, ton nom
 et ta photo Google ne sont jamais montrés aux autres joueurs.**
 
 Le « contrat d'honneur » (section Fun des Paramètres) est facultatif : si tu l'actives et que tu manques ton objectif de
@@ -63,7 +63,7 @@ la semaine, le message que tu as choisi à l'avance est envoyé à l'ami que tu 
 
 Tes séances, tes pas et ta fréquence cardiaque sont des **données de santé**. Le jeu ne les lit qu'avec ton accord
 explicite, donné dans la fenêtre d'autorisation d'Android ou d'iOS, et seulement pour faire fonctionner le jeu
-(certifier tes séances, faire progresser ton héros, classements). Elles ne servent **jamais** à de la publicité, ne sont
+(certifier tes séances, faire progresser ton héros, classements, montrer à tes amis que tu es en séance). Elles ne servent **jamais** à de la publicité, ne sont
 ni vendues ni transmises à des assureurs, des employeurs ou des courtiers en données.
 
 Tu peux retirer cet accord à tout moment dans les réglages de Health Connect ou de Santé : le jeu continue de

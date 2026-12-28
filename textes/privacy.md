@@ -1,6 +1,6 @@
 # Sol Fragments Privacy Policy
 
-*Last updated: December 27, 2026*
+*Last updated: December 29, 2026*
 
 Sol Fragments is a fitness game: your real workouts make your hero stronger. This page explains which data the game
 uses, why, where it goes and how to erase it. In short: **nothing the camera sees ever leaves your phone, and there are
@@ -45,7 +45,7 @@ access it. You can turn it off or erase it in your phone's Google settings.
 | **Friends, groups, chat** | Your friend requests, blocks, group workouts, and the messages you send (500 characters at most). The record of the requests you send, even cancelled ones (to whom and when), is used to stop one player from harassing another; no player can read it. |
 | **Reports** | If you report a message or a player: the reason, your optional details, the reported hero's name and, for a message, a copy of that message and the 10 before it in the chat. Only the game team reads them; the reported player doesn't know who reported them. |
 | **Bugs and ideas** | If you write to us from "A bug, an idea?": your message, the part of the game it is about, your language and whether you accept a reply by email. For a bug only: the game version, your phone model and its system version, shown before you send. Only the game team reads them. |
-| **Presence** | The last time you opened the game, visible to your friends and your group ("online"). |
+| **Presence** | The last time you opened the game, visible to your friends and your group ("online"), and whether a workout is in progress, visible to your friends only ("working out"). It is a yes or a no: never the exercise, the program or the start time. No history is kept. |
 | **Notifications** | Your phone's notification identifier, your language, and whether you accept social notifications, to tell you about an invitation, a friend request or a message. |
 | **Camera readings** (only if you turn on the camera tuning mode) | The angles of your joints during a set, **without any image**, to improve rep counting. |
 
@@ -53,7 +53,7 @@ access it. You can turn it off or erase it in your phone's Google settings.
 
 Other signed-in players only see: your **hero name**, your **level**, your **friend code**, your hero's appearance and
 equipment, your achievements and adventurer card, and your place in the rankings and the raid. Your friends also see
-when you were last online, and the messages you send them. **Your email address and your Google name and photo are
+when you were last online, whether you are working out, and the messages you send them. **Your email address and your Google name and photo are
 never shown to other players.**
 
 The "Pact of honour" (Fun section of the Settings) is optional: if you turn it on and miss your weekly goal, the message
@@ -63,7 +63,7 @@ you chose in advance is sent to the friend you picked.
 
 Your workouts, steps and heart rate are **health data**. The game only reads them with your explicit permission, given
 in the Android or iOS permission window, and only to run the game (certifying your workouts, making your hero progress,
-rankings). They are **never** used for advertising, and never sold or passed on to insurers, employers or data brokers.
+rankings, showing your friends that you are working out). They are **never** used for advertising, and never sold or passed on to insurers, employers or data brokers.
 
 You can withdraw this permission at any time in the Health Connect or Health settings: the game keeps working, and your
 workouts are simply "guided" instead of "verified".
