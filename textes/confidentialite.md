@@ -1,6 +1,6 @@
 # Politique de confidentialité de Sol Fragments
 
-*Dernière mise à jour : 29 décembre 2026*
+*Dernière mise à jour : 30 décembre 2026*
 
 Sol Fragments est un jeu de fitness : tes vraies séances de sport font progresser ton héros. Cette page explique quelles
 données le jeu utilise, pourquoi, où elles vont et comment les effacer. En bref : **la caméra ne filme rien qui quitte
@@ -43,7 +43,8 @@ n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Goo
 | **Séances** | Exercice, date, volume (répétitions, durée, charge) et preuve de la séance : mode (déclarée, guidée, vérifiée par la caméra ou le podomètre), nombre de pas, fréquence cardiaque moyenne si elle vient de Health Connect ou Santé. Le serveur s'en sert pour vérifier que la séance est réaliste et calculer les classements. |
 | **Profil de héros** | Nom de héros, niveau, code ami, et la carte d'aventurier que tu choisis de montrer (décor, devise, trois exploits au plus). |
 | **Amis, groupes, discussion** | Tes demandes d'amis, tes blocages, les séances de groupe, les messages que tu envoies (500 caractères au plus). La trace des demandes que tu envoies, même annulées (à qui et quand), sert à empêcher un joueur d'en harceler un autre ; aucun joueur ne peut la lire. |
-| **Signalements** | Si tu signales un message ou un joueur : le motif, ton détail facultatif, le nom du héros signalé et, pour un message, une copie de ce message et des 10 précédents de la discussion. Seule l'équipe du jeu les lit ; le joueur signalé ne sait pas qui l'a signalé. |
+| **Compagnie** (seulement si tu en fondes ou en rejoins une, ou si tu pars en reconnaissance) | Son nom (choisi par qui la fonde), son code, ses héros et ses invitations ; tes votes, tes veilles au camp, tes encouragements et tes mercis ; le résultat de chaque expédition, sans aucun nom. Pour savoir combien tu fais avancer ta Compagnie, le serveur relit tes séances et les résume en une valeur par jour : rien, veille au camp, séance courte ou grande séance (comparée à ta durée habituelle). La liste de tes fondations, arrivées et invitations sert à empêcher les abus ; aucun joueur ne peut la lire. |
+| **Signalements** | Si tu signales un message ou un joueur : le motif, ton détail facultatif, le nom du héros signalé (ou le nom et le code de la Compagnie, si c'est son nom que tu signales) et, pour un message, une copie de ce message et des 10 précédents de la discussion. Seule l'équipe du jeu les lit ; le joueur signalé ne sait pas qui l'a signalé. |
 | **Bugs et idées** | Si tu nous écris depuis « Un bug, une idée ? » : ton message, l'endroit du jeu concerné, ta langue et si tu acceptes une réponse par e-mail. Pour un bug seulement : la version du jeu, le modèle de ton téléphone et la version de son système, affichés avant l'envoi. Seule l'équipe du jeu les lit. |
 | **Présence** | L'heure à laquelle tu as ouvert le jeu pour la dernière fois, visible de tes amis et de ton groupe (« en ligne »), et si une séance est en cours, visible de tes amis seulement (« en séance »). C'est un oui ou un non : jamais l'exercice, ni le programme, ni l'heure de début. Aucun historique n'est gardé. |
 | **Notifications** | L'identifiant de notification de ton téléphone, ta langue, et si tu acceptes les notifications sociales, pour te prévenir d'une invitation, d'une demande d'ami ou d'un message. |
@@ -53,17 +54,20 @@ n'y avons pas accès. Tu peux la désactiver ou l'effacer dans les réglages Goo
 
 Les autres joueurs connectés voient seulement : ton **nom de héros**, ton **niveau**, ton **code ami**, l'apparence et
 l'équipement de ton héros, tes succès et ta carte d'aventurier, ainsi que ta place dans les classements et le raid.
-Tes amis voient aussi quand tu étais en ligne, si tu es en séance, et les messages que tu leur envoies. **Ton adresse e-mail, ton nom
-et ta photo Google ne sont jamais montrés aux autres joueurs.**
+Tes amis voient aussi quand tu étais en ligne, si tu es en séance, et les messages que tu leur envoies. Les héros de ta Compagnie voient en plus comment tu as aidé chaque jour (voir plus bas). **Ton adresse e-mail, ton nom et ta photo Google ne sont jamais montrés aux autres joueurs.**
 
 Le « contrat d'honneur » (section Fun des Paramètres) est facultatif : si tu l'actives et que tu manques ton objectif de
 la semaine, le message que tu as choisi à l'avance est envoyé à l'ami que tu as désigné.
+
+**Dans une Compagnie**, les autres héros et les mercenaires de la semaine voient ton héros, son niveau, ton code ami, la valeur de chaque jour de la semaine (rien, veille au camp, séance courte ou grande séance), tes votes, ce que tu as fait pendant tes veilles, et combien d'encouragements et de mercis tu as reçus. Ils ne voient **jamais** tes exercices, tes durées, tes pas ni ta fréquence cardiaque. Si tu quittes la Compagnie, elle peut encore voir ta semaine en cours jusqu'à la fin de la semaine suivante.
+
+Un joueur connecté qui a le code d'une Compagnie, ou une invitation, voit avant d'entrer son nom, son étendard, son niveau, son nombre de héros, ses écussons et sa destination, mais pas qui en fait partie.
 
 ## 4. Données de santé
 
 Tes séances, tes pas et ta fréquence cardiaque sont des **données de santé**. Le jeu ne les lit qu'avec ton accord
 explicite, donné dans la fenêtre d'autorisation d'Android ou d'iOS, et seulement pour faire fonctionner le jeu
-(certifier tes séances, faire progresser ton héros, classements, montrer à tes amis que tu es en séance). Elles ne servent **jamais** à de la publicité, ne sont
+(certifier tes séances, faire progresser ton héros, classements, montrer à tes amis que tu es en séance, faire avancer ta Compagnie si tu en rejoins une). Elles ne servent **jamais** à de la publicité, ne sont
 ni vendues ni transmises à des assureurs, des employeurs ou des courtiers en données.
 
 Tu peux retirer cet accord à tout moment dans les réglages de Health Connect ou de Santé : le jeu continue de
@@ -74,10 +78,9 @@ compris leurs exigences d'utilisation limitée.
 
 ## 5. Bases légales (RGPD)
 
-- **Exécution du service** que tu demandes : compte, sauvegarde, amis, groupes, discussion, classements, notifications.
-- **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les
-  réglages du téléphone.
-- **Intérêt légitime** : sécurité du jeu (vérification des séances, limites d'envoi de messages et de demandes d'amis,
+- **Exécution du service** que tu demandes : compte, sauvegarde, amis, groupes, discussion, Compagnies, classements, notifications.
+- **Consentement** : caméra, micro, données de santé, notifications. Tu peux le retirer à tout moment dans les réglages du téléphone. Montrer à une Compagnie comment tu as aidé chaque jour est aussi ton choix : tu le fais en fondant une Compagnie ou en la rejoignant, et tu l'arrêtes en la quittant.
+- **Intérêt légitime** : sécurité du jeu (vérification des séances, limites d'envoi de messages, de demandes d'amis et d'invitations de Compagnie,
   limite de création de comptes, adresse IP des connexions, blocage de joueurs),
   modération (traitement des signalements), amélioration du jeu (bugs et idées que tu nous envoies) et
   diagnostics techniques de l'outil de détection de posture (ML Kit, sur Android).
@@ -104,13 +107,13 @@ contractuelles (clauses contractuelles types de la Commission européenne ou cad
 - Tes données de compte sont gardées **tant que ton compte existe**.
 - Les discussions de groupe sont effacées **24 heures après la fin de la séance de groupe**.
 - La trace des demandes d'amis que tu envoies sert pendant **30 jours**, puis elle est effacée au nettoyage suivant.
+- Dans une Compagnie, le détail des semaines (les semaines où tu as participé, tes votes, tes veilles, tes encouragements et tes mercis) sert pendant **5 semaines**, une invitation pendant **14 jours** au plus et la liste qui empêche les abus pendant **30 jours** ; ils sont ensuite effacés au nettoyage suivant. La Compagnie elle-même disparaît quand son dernier héros la quitte.
 - Le texte d'une notification est effacé du serveur du jeu **dès son envoi**. S'il n'a pas pu partir en 24 heures, il
   n'est plus envoyé et il est effacé au nettoyage suivant.
 - Les signalements sont gardés **un an au plus**, le temps de la modération.
 - Les bugs et idées que tu envoies sont gardés **un an au plus**, et effacés avec ton compte si tu le supprimes.
-- Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, demandes
-  d'amis, blocages, groupes créés, messages, présence, connexions, identifiants de notification, relevés de la caméra et
-  signalements faits contre toi. Il reste seulement les signalements que tu as envoyés, jusqu'à leur
+- Quand tu supprimes ton compte, **tout est effacé immédiatement** : sauvegarde, séances, profil, amis, demandes d'amis, blocages, groupes créés, messages, place dans ta Compagnie, votes, veilles et mercis, présence, connexions, identifiants de notification, relevés de la caméra et
+  signalements faits contre toi. Si d'autres héros restent dans la Compagnie que tu as fondée, elle continue avec son nom et ses résultats, sans rien qui mène à toi ; si tu en étais le dernier héros, elle disparaît. À part cela, il reste seulement les signalements que tu as envoyés, jusqu'à leur
   effacement et sans lien avec ton compte (la copie de la discussion peut encore montrer ton nom de héros), et les
   journaux techniques de Supabase, jusqu'à la fin de leur durée de conservation chez ce prestataire.
 - Les données gardées sur ton téléphone sont effacées quand tu désinstalles l'app. Si la sauvegarde Google de ton
@@ -125,7 +128,7 @@ l'adresse liée à ton compte ; tu reçois une réponse sous un mois au plus.
 **Supprimer ton compte** : dans l'app, *Paramètres → ton compte → Supprimer mon compte*. Sans l'app :
 [page de suppression du compte](./suppression-compte.md).
 
-**Repartir de zéro** en gardant ton compte et tes amis : *Paramètres → ton compte → Repartir de zéro*, ou la même page.
+**Repartir de zéro** en gardant ton compte, tes amis et ta Compagnie : *Paramètres → ton compte → Repartir de zéro*, ou la même page.
 Ta partie, tes séances et tes relevés de la caméra en ligne sont effacés tout de suite.
 
 Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la **CNIL**
@@ -139,7 +142,7 @@ l'accord d'un parent. Si tu penses qu'un enfant plus jeune a créé un compte, �
 ## 10. Sécurité
 
 Les échanges avec le serveur sont chiffrés (HTTPS). Chaque joueur ne peut lire et modifier que ses propres données ;
-les classements, les amis et la discussion passent par des fonctions du serveur qui ne montrent que le nécessaire.
+les classements, les amis, la discussion et les Compagnies passent par des fonctions du serveur qui ne montrent que le nécessaire.
 Aucun mot de passe n'est stocké : la connexion se fait par lien envoyé par e-mail ou par Google.
 
 ## 11. Changements

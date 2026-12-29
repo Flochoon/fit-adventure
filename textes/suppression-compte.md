@@ -26,6 +26,7 @@ Tout ce qui est en ligne, **définitivement** :
 - ton adresse e-mail et ton compte, avec le nom et la photo Google qui y sont gardés si tu te connectais avec Google ;
 - ta sauvegarde en ligne (pas par jour compris), tes séances, tes records et ton profil de héros (nom, niveau, code ami, carte d'aventurier) ;
 - tes amis, tes demandes d'amis, tes blocages, les groupes que tu as créés, tes messages et tes discussions avec tes amis ;
+- ta place dans ta Compagnie, avec tes votes, tes veilles, tes encouragements et tes mercis (la Compagnie elle-même disparaît si tu en étais le dernier héros) ;
 - ta place dans les classements et le raid ;
 - ta présence (« en ligne »), tes connexions (date, adresse IP, type d'appareil), tes identifiants de notification et tes relevés de la caméra ;
 - les bugs et les idées que tu nous as envoyés depuis le jeu ;
@@ -41,14 +42,14 @@ Le compte ne peut pas être récupéré.
 - **Ta voix de coach et ton cri de victoire** n'ont jamais quitté ton téléphone : ils disparaissent aussi avec l'app.
 - **Les signalements que tu as envoyés** restent pour la modération, sans lien avec ton compte (la copie de la
   discussion peut encore montrer ton nom de héros), et sont effacés au bout d'un an au plus.
+- **La Compagnie que tu as fondée**, s'il y reste d'autres héros : elle garde son nom et ses résultats, sans rien qui mène à toi.
 - **Les journaux techniques** de Supabase, notre hébergeur (adresse IP, date des connexions), restent jusqu'à la fin de
   leur durée de conservation chez lui.
 
 ## Si tu repars de zéro
 
 Ton héros, tes séances, tes records, ton or, tes programmes, tes réglages, ta place dans les classements et tes relevés de
-la caméra envoyés en ligne sont effacés. Tu gardes ton compte, ton adresse e-mail, ton code ami, tes amis, tes blocages et
-tes discussions. Dans le jeu : *Paramètres → ton compte → Repartir de zéro*.
+la caméra envoyés en ligne sont effacés. Tu gardes ton compte, ton adresse e-mail, ton code ami, tes amis, ta Compagnie, tes blocages et tes discussions. Dans le jeu : *Paramètres → ton compte → Repartir de zéro*.
 
 ## Relevés de la caméra
 
